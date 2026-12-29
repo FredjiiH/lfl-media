@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Your free 12-week strength plan · Lift For Later</title>
+<meta name="description" content="A free 12-week strength plan for women 35+: set to your level, at home or in the gym, with progress tracking.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#F6F8F7">
+<style>
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--page:#E3E9E7;--bg:#F6F8F7;--card:#FFF;--ink:#22302F;--muted:#56635F;--line:rgba(34,48,47,.12);--primary:#2F5862;--soft:#D3E5E1;--sand:#E5C99C;--onp:#F6F8F7}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:110px}
+a{color:var(--primary)}
+.shell{max-width:720px;margin:0 auto;padding:0 20px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.wordmark{display:flex;align-items:center;gap:9px;font-weight:700;font-size:19px;text-decoration:none;color:var(--ink)}
+.print{font-size:15px;font-weight:600;text-decoration:none}
+.eyebrow{font-size:15px;font-weight:600;color:var(--primary);margin:10px 0 10px}
+h1{font-weight:700;font-size:clamp(30px,6vw,42px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px}
+h1 span{color:var(--primary)}
+.lede{color:var(--muted);margin:0 0 22px}
+.weekbar{display:flex;align-items:center;justify-content:space-between;background:var(--soft);border-radius:999px;padding:6px;margin-bottom:18px}
+.weekbar button{width:44px;height:44px;border-radius:50%;border:0;background:var(--card);font:700 22px/1 inherit;color:var(--primary);cursor:pointer}
+.weekbar strong{font-size:20px}.wk-label,.wk-of{color:var(--muted);font-weight:600}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:10px 0;border-bottom:1px solid var(--line)}
+.tabs button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 16px;font:600 15px inherit;color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--primary);border-color:var(--primary);color:var(--onp)}
+main{padding-top:18px}
+.ex{background:var(--card);border-radius:22px;padding:20px 20px 16px;margin-bottom:14px;box-shadow:0 1px 0 var(--line)}
+.exhead{display:flex;gap:14px;align-items:center}
+.num{flex:0 0 40px;height:46px;border-radius:20px 20px 6px 6px;background:var(--soft);color:var(--primary);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.ex h3{margin:0;font-size:20px;line-height:1.2}
+.reps{margin:2px 0 0;color:var(--muted);font-size:15px;font-weight:600}
+.d{margin:12px 0 8px}
+.cues{margin:0 0 8px;padding-left:20px;color:var(--muted)}
+.cues li{margin:2px 0}
+.up{margin:0 0 12px;font-size:15px;color:var(--muted)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);padding-top:12px}
+.set{display:flex;align-items:center;gap:8px;background:var(--bg);border-radius:999px;padding:8px 14px;font-weight:600;font-size:15px;cursor:pointer}
+.set input{width:22px;height:22px;accent-color:var(--primary)}
+.wt{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--muted)}
+.wt input{width:92px;padding:9px 10px;border:1px solid var(--line);border-radius:12px;font:16px inherit}
+.btn{display:inline-block;border:0;background:var(--primary);color:var(--onp);font:700 17px inherit;padding:15px 22px;border-radius:999px;cursor:pointer}
+.finish{width:100%;margin:6px 0 10px}
+.prose{background:var(--card);border-radius:22px;padding:6px 22px 18px}
+.prose h2,.panel h2{font-size:21px;margin:22px 0 8px}
+.prose li{margin:6px 0}
+.small{font-size:14px;color:var(--muted)}.muted{color:var(--muted);margin-top:0}.mt{margin-top:34px!important}
+.grid{display:grid;grid-template-columns:1fr 80px 80px;gap:6px;max-width:420px}
+.gh{font-size:14px;font-weight:700;color:var(--muted);text-align:center}
+.gw{font-weight:600;padding:10px 0}
+.gc{height:44px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--onp)}
+.gc.ok{background:var(--primary);border-color:var(--primary)}
+.days{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.days button{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;font:600 15px inherit;cursor:pointer;color:var(--ink)}
+.days button.on{background:var(--sand);border-color:var(--sand)}
+.time{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:14px}
+.time input{padding:9px 10px;border:1px solid var(--line);border-radius:12px;font:16px inherit}
+.linkish{background:none;border:0;color:var(--muted);text-decoration:underline;font:14px inherit;margin-top:26px;cursor:pointer;padding:0}
+footer{margin-top:40px;padding:20px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.timer{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));z-index:10;width:min(420px,calc(100% - 32px))}
+.tbtn{width:100%;border:0;border-radius:999px;background:var(--ink);color:var(--onp);font:700 17px inherit;padding:15px;cursor:pointer;box-shadow:0 8px 24px rgba(34,48,47,.25)}
+.tpanel{background:var(--card);border-radius:24px;padding:16px;margin-bottom:10px;box-shadow:0 8px 24px rgba(34,48,47,.2);text-align:center}
+.tclock{font-weight:800;font-size:56px;letter-spacing:-1px;color:var(--primary)}
+.run .tclock{color:var(--ink)}
+.tchoices{display:flex;justify-content:center;gap:8px;margin:6px 0 12px}
+.tchoices button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;font:600 15px inherit;cursor:pointer;color:var(--ink)}
+.tchoices button.on{background:var(--soft);border-color:var(--soft)}
+.tpanel .btn{width:100%}
+@media(max-width:420px){.wt{margin-left:0}}
+.quiz{background:var(--card);border-radius:24px;padding:22px;margin:6px 0 20px}
+.quiz h2{font-size:22px;margin:0 0 4px}
+.q{margin:20px 0 0}.q>p{font-weight:700;margin:0 0 8px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opts button{text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:16px;padding:13px 16px;font:600 16px inherit;color:var(--ink);cursor:pointer}
+.opts button small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.opts button.on{background:var(--soft);border-color:var(--primary)}
+.note{background:#FBF4E8;border-left:4px solid var(--sand);border-radius:12px;padding:12px 14px;font-size:15px;margin:12px 0}
+.profile{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--soft);border-radius:18px;padding:12px 14px;margin:0 0 16px;font-size:15px}
+.chip{white-space:nowrap;background:var(--card);border-radius:999px;padding:5px 12px;font-weight:700;color:var(--primary)}
+.profile .linkish{margin:0 0 0 auto}
+.phase{background:var(--primary);color:var(--onp);border-radius:22px;padding:18px 20px;margin-bottom:14px}
+.phase .k{font-size:14px;font-weight:600;opacity:.85}.phase h2{margin:2px 0 6px;font-size:22px}
+.phase p{margin:4px 0;font-size:15px}
+.slots{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.slots button{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 14px;font:600 15px inherit;color:var(--ink);cursor:pointer}
+.slots button.on{border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary)}
+.slots button.done::after{content:" ✓";color:var(--primary);font-weight:800}
+.block{background:var(--card);border-radius:22px;padding:18px 20px;margin-bottom:14px}
+.block h3{margin:0 0 4px;font-size:19px}
+.block ul{margin:8px 0 0;padding-left:20px}.block li{margin:4px 0}
+.why{font-size:14px;color:var(--ink);background:var(--bg);border-radius:12px;padding:9px 12px;margin:0 0 10px}
+.why b{color:var(--primary)}
+.swap{font-size:14px;color:var(--muted);margin:0 0 10px}
+.adj{display:flex;gap:6px;margin:0 0 10px}
+.adj button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font:600 13px inherit;color:var(--muted);cursor:pointer}
+.adj button.on{background:var(--soft);color:var(--primary);border-color:var(--soft)}
+.tag{display:inline-block;font-size:12px;font-weight:700;background:var(--sand);color:var(--ink);border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+.weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+.wcell{border-radius:14px;padding:10px 6px;text-align:center;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--muted);cursor:pointer}
+.wcell b{display:block;font-size:18px;color:var(--ink)}
+.wcell.cur{border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary)}
+.wcell.full{background:var(--primary);border-color:var(--primary);color:var(--onp)}.wcell.full b{color:var(--onp)}
+.wcell.part{background:var(--soft)}
+.scale{display:flex;gap:6px;margin:6px 0 12px}
+.scale button{width:46px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);font:700 16px inherit;color:var(--ink);cursor:pointer}
+.scale button.on{background:var(--primary);color:var(--onp);border-color:var(--primary)}
+.miles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mile{border-radius:18px;padding:14px 10px;text-align:center;background:var(--card);border:1px dashed var(--line)}
+.mile.got{border:0;background:var(--sand)}
+.mile b{display:block;font-size:15px}.mile span{font-size:13px;color:var(--muted)}
+.chart{width:100%;height:auto;background:var(--card);border-radius:18px}
+.num-in{width:90px;padding:9px 10px;border:1px solid var(--line);border-radius:12px;font:16px inherit}
+details.block summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none}
+details.block summary::after{content:"+";float:right;color:var(--primary);font-weight:800}
+details.block[open] summary::after{content:"–"}
+.src{font-size:13px;color:var(--muted)}
+.how{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font:700 14px inherit;color:var(--primary);cursor:pointer;margin:0 0 10px}
+.anim{background:var(--bg);border-radius:16px;margin:0 0 10px;padding:4px}
+.anim svg{display:block;width:100%;height:auto}
+.anim p{margin:0 8px 6px;font-size:13px;color:var(--muted)}
+
+.mailcard{background:var(--card);border-radius:22px;padding:18px 20px;margin:0 0 16px;box-shadow:0 1px 0 var(--line)}
+.mailcard h2{font-size:19px;margin:0 0 4px}.mailcard p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.mailcard .r{display:flex;gap:8px}.mailcard input[type=email]{flex:1;min-width:0;height:48px;border:1px solid var(--line);border-radius:14px;padding:0 14px;font:16px inherit;background:var(--bg);color:var(--ink)}
+.mailcard .btn{padding:0 20px;height:48px;font-size:16px}
+.mailcard label{display:flex;gap:8px;align-items:flex-start;font-size:13px;color:var(--muted);margin:10px 0 0}
+.mailcard label input{margin-top:2px;width:17px;height:17px;accent-color:var(--primary);flex:none}
+.mailcard .linkish{margin:10px 0 0}.mailcard .err{color:#9A3B2E;font-size:13px;margin:8px 0 0;display:none}
+.pv{position:sticky;top:0;z-index:60;background:var(--sand);color:var(--ink);font-size:13px;font-weight:600;text-align:center;padding:8px 12px}
+</style>
+</head>
+<body>
+<div class="pv">Preview. Not live. The email card here sends nothing.</div>
+<div class="shell">
+<header class="top">
+  <a class="wordmark" href="index.html"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 58V30a18 18 0 0 1 36 0v28" fill="none" stroke="#2F5862" stroke-width="7" stroke-linecap="round"/><circle cx="32" cy="31" r="7" fill="#E5C99C"/></svg>Lift For Later</a>
+  <a class="print" href="https://liftforlater.com/lift-for-later-2x20-strength-plan.pdf">Printable starter</a>
+</header>
+
+<p class="eyebrow">Your free 12-week plan</p>
+<h1>Get stronger in <span>12 weeks</span>.</h1>
+<p class="lede" id="lede">Two or three short sessions a week, at home or in the gym. Answer five quick questions and the plan sets itself to your level.</p>
+
+<section id="quiz" class="quiz" hidden>
+  <h2>Set up your plan</h2>
+  <p class="small">Takes a minute. Your answers stay on this device.</p>
+  <div class="q" data-q="safety"><p>First, does any of this apply to you? Tick all that do.</p>
+    <div class="opts multi">
+      <button data-v="heart">Chest pain, a heart condition, or high blood pressure that isn't controlled</button>
+      <button data-v="dizzy">Dizziness or fainting</button>
+      <button data-v="recent">Surgery, a fracture or a joint injury in the last 6 months</button>
+      <button data-v="bone">Diagnosed osteoporosis</button>
+      <button data-v="preg">Pregnant</button>
+      <button data-v="none">None of these</button>
+    </div>
+    <div id="safety-note" class="note" hidden><b>Please check with your doctor or physiotherapist before you start.</b> Show them this plan: it's moderate, but they know your history. You can still set it up and read through it.</div>
+  </div>
+  <div class="q" data-q="exp"><p>Have you done strength training before?</p>
+    <div class="opts">
+      <button data-v="1">Never, or not for years</button>
+      <button data-v="2">On and off<small>I know the basics but I'm not training regularly now</small></button>
+      <button data-v="3">Yes, regularly<small>For six months or more</small></button>
+    </div></div>
+  <div class="q" data-q="joints"><p>How are your knees, hips, back and shoulders?</p>
+    <div class="opts">
+      <button data-v="0">Fine</button>
+      <button data-v="1">Some stiffness or niggles<small>We'll start you on gentler versions</small></button>
+      <button data-v="2">Pain that limits everyday life<small>We'll start gentle, and suggest a check-up first</small></button>
+    </div></div>
+  <div class="q" data-q="equip"><p>Where will you train?</p>
+    <div class="opts">
+      <button data-v="db">At home, with dumbbells</button>
+      <button data-v="band">At home, with a resistance band or nothing</button>
+      <button data-v="gym">In a gym</button>
+    </div></div>
+  <div class="q" data-q="time"><p>How long can a session be?</p>
+    <div class="opts">
+      <button data-v="20">About 20 minutes</button>
+      <button data-v="30">About 30 minutes</button>
+    </div></div>
+  <div class="q" data-q="days"><p>How many days a week?</p>
+    <div class="opts">
+      <button data-v="2">2 days<small>The minimum the WHO advises for strength</small></button>
+      <button data-v="3">3 days</button>
+    </div></div>
+  <button id="quiz-go" class="btn finish mt" disabled>Build my plan</button>
+</section>
+
+<div id="app" hidden>
+  <div class="mailcard" id="mailcard" hidden>
+    <h2>Keep your plan</h2>
+    <p>Your plan lives on this device. Get the link by email so you can find it again, plus a short note when a new study is worth your time.</p>
+    <div class="r"><input type="email" id="mc-email" placeholder="Your email" autocomplete="email"><button class="btn" id="mc-go">Send</button></div>
+    <label><input type="checkbox" id="mc-ok"> <span>Yes, send me the link and occasional Lift For Later emails. I can unsubscribe any time.</span></label>
+    <p class="err" id="mc-err">Please enter a valid email and tick the box.</p>
+    <button class="linkish" id="mc-no">Not now</button>
+  </div>
+  <div class="profile"><span id="prof"></span><button class="linkish" id="redo">Change answers</button></div>
+  <div class="weekbar">
+    <button id="wk-prev" aria-label="Previous week">‹</button>
+    <div><span class="wk-label">Week</span> <strong id="wk-num">1</strong> <span class="wk-of">of 12</span></div>
+    <button id="wk-next" aria-label="Next week">›</button>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button data-tab="today" class="on">Today</button>
+    <button data-tab="plan">12-week plan</button>
+    <button data-tab="progress">Progress</button>
+    <button data-tab="learn">Learn</button>
+  </nav>
+
+  <main>
+  <section data-panel="today">
+    <div class="phase" id="phase"></div>
+    <div class="slots" id="slots"></div>
+    <details class="block" id="warm" open><summary>1 · Warm-up, 5 minutes</summary>
+      <ul>
+        <li><b>March on the spot</b>, 1 minute. Swing your arms.</li>
+        <li><b>Arm circles</b>, 30 seconds forwards, 30 backwards.</li>
+        <li><b>Hip hinges</b>, 10: hands on hips, push your hips back, chest forward, stand tall.</li>
+        <li><b>Slow sit-to-stands</b>, 8, from a chair.</li>
+        <li><b>Step-back lunges</b>, 5 each side, holding a counter if you like.</li>
+        <li><b>Shoulder rolls and a few deep breaths</b>, 30 seconds.</li>
+      </ul>
+    </details>
+    <h2 class="mt" style="font-size:19px;margin:22px 0 10px">2 · Strength</h2>
+    <div id="list"></div>
+    <div class="block" id="balance"></div>
+    <button id="finish" class="btn finish">Finish session</button>
+    <p class="small" id="fin-msg"></p>
+  </section>
+
+  <section data-panel="plan" hidden>
+    <div class="block">
+      <h3>How the 12 weeks work</h3>
+      <p class="muted">Three phases of four weeks. The exercises stay the same, so you get good at them. What changes is the effort.</p>
+      <div id="phases"></div>
+    </div>
+    <div class="block">
+      <h3>Effort, out of 10</h3>
+      <p class="muted">After each set, ask: how many more could I have done with good form?</p>
+      <ul>
+        <li><b>6 out of 10</b>: about 4 more. Steady, you could chat.</li>
+        <li><b>7 out of 10</b>: about 3 more. Working, breathing harder.</li>
+        <li><b>8 out of 10</b>: about 2 more. Hard, but the last rep looks like the first.</li>
+      </ul>
+      <p class="small">This plan never asks you to go to failure.</p>
+    </div>
+    <div class="block">
+      <h3>When to go up</h3>
+      <p>When you reach the top of the rep range on every set, and it felt easier than this week's effort, go up next session: the next dumbbell, a stronger band, or the next harder version.</p>
+      <p class="small">The American College of Sports Medicine suggests a 2–10% increase in load when you can do one or two reps more than the target. At home, that usually means the next dumbbell up.</p>
+    </div>
+    <div class="block">
+      <h3>Missed a week?</h3>
+      <p class="muted">Repeat it. Twelve weeks can take fourteen. Coming back is the skill.</p>
+    </div>
+    <div class="block">
+      <h3>Put it in your calendar</h3>
+      <p class="muted">Pick your days and a time. You get a file your phone's calendar can open, with 12 weeks of sessions.</p>
+      <div class="days" id="cal-days"></div>
+      <label class="time">Time <input type="time" id="cal-time" value="08:00"></label>
+      <button class="btn" id="cal-go">Add to my calendar</button>
+      <p class="small" id="cal-msg"></p>
+    </div>
+  </section>
+
+  <section data-panel="progress" hidden>
+    <div class="block">
+      <h3>Sessions</h3>
+      <p class="muted">Tap a week to open it.</p>
+      <div class="weeks" id="weeks"></div>
+    </div>
+    <div class="block">
+      <h3>Milestones</h3>
+      <div class="miles" id="miles"></div>
+    </div>
+    <div class="block">
+      <h3>Chair test</h3>
+      <p class="muted">Sit in a chair without arms, arms crossed. Count how many times you stand up fully in 30 seconds. Do it in week 1, then again in weeks 4, 8 and 12.</p>
+      <div id="chair"></div>
+      <p class="src">The 30-second chair stand is a tested measure of leg strength in adults over 60 (Jones et al., 1999). We use it as your own before-and-after, not to compare you with anyone.</p>
+    </div>
+    <div class="block">
+      <h3>Weekly check-in, week <span id="ci-wk">1</span></h3>
+      <p class="muted">Ten seconds at the end of the week. It shows how training sits with the rest of your life.</p>
+      <p style="margin:10px 0 0;font-weight:700">Energy this week</p><div class="scale" data-ci="energy"></div>
+      <p style="margin:0;font-weight:700">Sleep this week</p><div class="scale" data-ci="sleep"></div>
+      <p style="margin:0;font-weight:700">Joints</p>
+      <div class="scale" data-ci="joints" data-labels="Fine|Niggly|Sore"></div>
+      <p class="small" id="ci-tip"></p>
+    </div>
+    <div class="block">
+      <h3>Your weights</h3>
+      <p class="muted">Heaviest weight you logged each week on the two main lifts.</p>
+      <div id="chart"></div>
+    </div>
+    <div class="block">
+      <h3>Energy and sleep</h3>
+      <div id="chart2"></div>
+    </div>
+    <button class="linkish" id="reset">Clear all my progress</button>
+  </section>
+
+  <section data-panel="learn" hidden>
+    <details class="block" open><summary>Why this works</summary>
+      <ul>
+        <li>The WHO advises muscle-strengthening activities for <b>all major muscle groups on 2 or more days a week</b> (Bull et al., 2020).</li>
+        <li>A review of sixteen studies linked about <b>30–60 minutes a week</b> of strength training with the largest lower risk of early death, heart disease and cancer: about 10–20%. That's a link, not proof of cause (Momma et al., 2022).</li>
+        <li>In a review of 47 studies in older adults, strength training raised strength by roughly a quarter to a third on common lifts, and more with higher intensity (Peterson et al., 2010).</li>
+        <li>A review of 49 studies found an average gain of about 1.1 kg of lean mass in ageing adults, with more from higher-volume programmes (Peterson et al., 2011).</li>
+        <li>In the LIFTMOR trial, 101 postmenopausal women with low bone mass did 8 months of supervised, twice-weekly heavy lifting and impact training. Their spine bone density improved compared with a low-intensity home programme (Watson et al., 2018). That was heavy and supervised; this plan is a gentler start.</li>
+        <li>Across trials in people aged 60 and over, exercise reduced the rate of falls by 23%. Exercises that target balance, gait and strength work best, which is why every session ends with balance (Sherrington et al., 2019).</li>
+      </ul>
+    </details>
+    <details class="block"><summary>Protein</summary>
+      <p>Muscle is built from protein, and older adults need more of it than younger ones. An expert group (PROT-AGE) recommends at least <b>1.0–1.2 g of protein per kg of body weight a day</b> for people over 65, and at least 1.2 g for those who exercise (Bauer et al., 2013).</p>
+      <p>As a reference point: for a woman weighing 70 kg, 1.2 g per kg is about 84 g a day. Spread it over your meals rather than saving it for dinner.</p>
+      <ul>
+        <li>Greek yoghurt or quark at breakfast</li>
+        <li>Eggs, fish, chicken, tofu, lentils or beans at lunch and dinner</li>
+        <li>Cottage cheese, milk or a handful of nuts as a snack</li>
+      </ul>
+      <p class="note">If you have kidney disease, talk to your doctor before eating more protein: the same expert group makes exceptions for it.</p>
+    </details>
+    <details class="block"><summary>Recovery</summary>
+      <ul>
+        <li>Leave at least one day between sessions. The American College of Sports Medicine recommends 2–3 days a week for beginners.</li>
+        <li>Mild soreness a day or two later is normal, and it fades as you get used to training.</li>
+        <li>Sharp pain during a movement isn't normal: stop that exercise and use an easier version next time.</li>
+        <li>A walk on the days between sessions helps you feel less stiff.</li>
+      </ul>
+    </details>
+    <details class="block"><summary>Sleep</summary>
+      <p>A review of 13 randomised trials found that regular strength training improved sleep, with the greatest benefit for sleep quality (Kovacevic et al., 2018).</p>
+      <p>If evening sessions keep you awake, try training earlier in the day.</p>
+    </details>
+    <details class="block"><summary>Training on bad days</summary>
+      <ul>
+        <li><b>Joints aching:</b> train around it, not through it. Use the easier version, a smaller range and a lighter weight. If a joint is swollen, or the same pain keeps coming back, see a doctor or physiotherapist.</li>
+        <li><b>Slept badly:</b> do the warm-up, the balance and one set of each exercise at effort 6. That still counts.</li>
+        <li><b>Hot flushes:</b> a cool room, a fan, water within reach and layers you can take off. Take longer rests. If hot flushes are disrupting your days or nights, raise it with your doctor.</li>
+        <li><b>Low energy or a stressful week:</b> ten minutes counts. Warm-up and the first three exercises.</li>
+        <li><b>Ill, with a fever or chest symptoms:</b> rest, and pick up where you left off.</li>
+      </ul>
+    </details>
+    <details class="block"><summary>Safety</summary>
+      <ul>
+        <li><b>Talk to your doctor or physiotherapist first</b> if you have chest pain, dizziness or a heart condition, have had recent surgery or a fracture, have osteoporosis, or are unsure whether strength training suits you.</li>
+        <li>Breathe out as you lift, breathe in as you lower. Don't hold your breath.</li>
+        <li>Do the balance drills next to a kitchen counter or a sturdy chair.</li>
+        <li>Stop and seek help if you feel chest pain, unusual breathlessness, or dizziness.</li>
+      </ul>
+      <p class="small">This plan is general education, not personal medical advice.</p>
+    </details>
+  </section>
+  </main>
+</div>
+
+<footer>
+  <p>Sources: Bull et al., Br J Sports Med 2020 (WHO guidelines) · Momma et al., Br J Sports Med 2022 · American College of Sports Medicine, Med Sci Sports Exerc 2009 · Fragala et al., J Strength Cond Res 2019 · Peterson et al., Ageing Res Rev 2010 · Peterson et al., Med Sci Sports Exerc 2011 · Watson et al., J Bone Miner Res 2018 · Sherrington et al., Cochrane Database Syst Rev 2019 · Jones et al., Res Q Exerc Sport 1999 · Bauer et al., J Am Med Dir Assoc 2013 · Kovacevic et al., Sleep Med Rev 2018.</p>
+  <p>Education, not medical advice. © 2026 Lift For Later · <a href="https://liftforlater.com/privacy">Privacy Policy</a></p>
+</footer>
+</div>
+
+<div class="timer" id="timer">
+  <div class="tpanel" id="t-panel" hidden>
+    <div class="tclock" id="t-clock">1:30</div>
+    <div class="tchoices" id="t-choices"><button data-s="60">1:00</button><button data-s="90" class="on">1:30</button><button data-s="120">2:00</button></div>
+    <button class="btn" id="t-go">Start rest</button>
+  </div>
+  <button class="tbtn" id="t-toggle">Rest timer</button>
+</div>
+<script>
+// Lift For Later exercise animations: a side-view figure posed by keyframes.
+// Legs use 2-link IK to planted ankles; arms use world angles (0 = straight down, +90 = pointing forward), angles relative to the torso, or IK.
+(function () {
+const L = {th: 46, sh: 44, to: 54, ua: 30, fa: 28, neck: 8, head: 11.5, foot: 16, heel: 4};
+const FLOOR = 210;
+const C = {near: "#2F5862", far: "#93B5B0", skin: "#2F5862", prop: "#C9D6D3", prop2: "#B7C8C4", sand: "#E5C99C", db: "#22302F", floor: "rgba(34,48,47,.18)"};
+const add = (a, b) => [a[0] + b[0], a[1] + b[1]], sub = (a, b) => [a[0] - b[0], a[1] - b[1]];
+const len = v => Math.hypot(v[0], v[1]), sc = (v, k) => [v[0] * k, v[1] * k], nrm = v => sc(v, 1 / (len(v) || 1));
+const rad = d => d * Math.PI / 180, dirA = d => [Math.sin(rad(d)), Math.cos(rad(d))];
+function ik(p0, p2, l1, l2, bend) {
+  const d = sub(p2, p0), dist = Math.min(len(d), l1 + l2 - 0.01);
+  const base = Math.atan2(d[1], d[0]);
+  const ca = Math.max(-1, Math.min(1, (l1 * l1 + dist * dist - l2 * l2) / (2 * l1 * dist)));
+  const a = base - bend * Math.acos(ca);
+  const mid = add(p0, [Math.cos(a) * l1, Math.sin(a) * l1]);
+  return [mid, add(mid, sc(nrm(sub(add(p0, sc(nrm(d), dist)), mid)), l2))];
+}
+function solve(P) {
+  if (P.line) { const r = rad(P.line.ang), d = [Math.cos(r), -Math.sin(r)], a = P.line.a; P = Object.assign({}, P, {hip: [a[0] + (L.th + L.sh) * d[0], a[1] + (L.th + L.sh) * d[1]], sh: [a[0] + (L.th + L.sh + L.to) * d[0], a[1] + (L.th + L.sh + L.to) * d[1]]}); }
+  const hip = P.hip;
+  const tdir = P.sh ? nrm(sub(P.sh, hip)) : [Math.sin(rad(P.t || 0)), -Math.cos(rad(P.t || 0))];
+  const sh = add(hip, sc(tdir, L.to));
+  const hd = P.head == null ? 0 : P.head; // head tilt relative to torso, degrees
+  const hdir = [tdir[0] * Math.cos(rad(hd)) - tdir[1] * Math.sin(rad(hd)), tdir[0] * Math.sin(rad(hd)) + tdir[1] * Math.cos(rad(hd))];
+  const neck = add(sh, sc(tdir, 3)), head = add(neck, sc(hdir, L.neck + L.head));
+  const down = Math.atan2(-tdir[0], -tdir[1]) * 180 / Math.PI; // torso "down" in world-angle terms
+  const out = {hip, sh, neck, head, tdir, legs: {}, arms: {}};
+  const fx = P.face || 1;
+  for (const k of ["f", "n"]) {
+    const g = P.legs[k]; const [knee, ank] = ik(hip, g.a, L.th, L.sh * (g.ss || 1), g.b == null ? 1 : g.b);
+    const fa = rad(g.toe || 0);
+    out.legs[k] = {hip, knee, ank, toe: add(ank, [Math.cos(fa) * L.foot * fx, Math.sin(fa) * L.foot]), heel: add(ank, [-Math.cos(fa) * L.heel * fx, -Math.sin(fa) * L.heel])};
+    const m = P.arms[k]; let elb, hand;
+    if (m.wa || m.ra) { const w = m.wa || [m.ra[0] + down, m.ra[1] + down]; elb = add(sh, sc(dirA(w[0]), L.ua * (m.s == null ? 1 : m.s))); hand = add(elb, sc(dirA(w[1]), L.fa)); }
+    else { [elb, hand] = ik(sh, m.a ? m.a : add(sh, m.r), L.ua * (m.s == null ? 1 : m.s), L.fa, m.b == null ? -1 : m.b); }
+    out.arms[k] = {sh, elb, hand};
+  }
+  return out;
+}
+const lerp = (a, b, t) => typeof a === "number" ? a + (b - a) * t : Array.isArray(a) ? a.map((x, i) => lerp(x, b[i], t)) : a && typeof a === "object" ? Object.fromEntries(Object.keys(a).map(k => [k, b && k in b ? lerp(a[k], b[k], t) : a[k]])) : a;
+const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+function poseAt(A, time) {
+  const total = A.keys.reduce((s, k) => s + k.d, 0); let t = ((time % total) + total) % total;
+  for (let i = 0; i < A.keys.length; i++) { const k = A.keys[i]; if (t <= k.d) { const nx = A.keys[(i + 1) % A.keys.length]; return lerp(k.p, nx.p, k.lin ? t / k.d : ease(t / k.d)); } t -= k.d; }
+  return A.keys[0].p;
+}
+const f1 = n => n.toFixed(1);
+// Tapered capsule from p (radius r1) to q (radius r2).
+function cap(p, q, r1, r2, col) {
+  const d = nrm(sub(q, p)), n = [-d[1], d[0]];
+  const a1 = add(p, sc(n, r1)), a2 = add(q, sc(n, r2)), b2 = add(q, sc(n, -r2)), b1 = add(p, sc(n, -r1));
+  return `<path d="M${f1(a1[0])},${f1(a1[1])}L${f1(a2[0])},${f1(a2[1])}A${r2},${r2} 0 0 0 ${f1(b2[0])},${f1(b2[1])}L${f1(b1[0])},${f1(b1[1])}A${r1},${r1} 0 0 0 ${f1(a1[0])},${f1(a1[1])}Z" fill="${col}"/>`;
+}
+function dumbbell(p, ang) {
+  const r = ang || 0;
+  return `<g transform="translate(${f1(p[0])},${f1(p[1])}) rotate(${r})" fill="${C.db}"><rect x="-10" y="-2.4" width="20" height="4.8" rx="2"/><rect x="-14" y="-6.5" width="6" height="13" rx="2.5"/><rect x="8" y="-6.5" width="6" height="13" rx="2.5"/></g>`;
+}
+const PROPS = {
+  chair: x => `<g fill="none" stroke="${C.prop}" stroke-width="6" stroke-linecap="round"><path d="M${x - 2} 166 H${x + 44} M${x + 2} 166 V${FLOOR} M${x + 40} 166 V${FLOOR} M${x - 2} 166 V110"/></g>`,
+  counter: x => `<g><rect x="${x}" y="118" width="90" height="${FLOOR - 118}" fill="${C.prop}" rx="4"/><rect x="${x - 6}" y="112" width="102" height="9" rx="3" fill="${C.prop2}"/></g>`,
+  mat: () => `<rect x="30" y="${FLOOR - 4}" width="260" height="5" rx="2.5" fill="${C.sand}"/>`,
+  bench: x => `<g><rect x="${x}" y="148" width="72" height="10" rx="4" fill="${C.prop2}"/><path d="M${x + 10} 158 V${FLOOR} M${x + 62} 158 V${FLOOR}" stroke="${C.prop}" stroke-width="6" stroke-linecap="round"/></g>`
+};
+const EDGE = ' stroke="#F6F8F7" stroke-width="1.6"';
+function leg(g, col, edge) { const sh = Math.hypot(g.ank[0] - g.knee[0], g.ank[1] - g.knee[1]) < 20; return `<g${edge ? EDGE : ''}>` + cap(g.hip, g.knee, 10.5, 7.5, col) + cap(g.knee, g.ank, 7.5, sh ? 7 : 4.8, col) + (sh ? '' : cap(g.heel, g.toe, 4.6, 3.2, col)) + '</g>'; }
+function arm(m, col, edge) { return `<g${edge ? EDGE : ''}>` + cap(m.sh, m.elb, 6.4, 5, col) + cap(m.elb, m.hand, 5, 3.8, col) + `<circle cx="${f1(m.hand[0])}" cy="${f1(m.hand[1])}" r="4.6" fill="${col}"/></g>`; }
+const BAND = "#D9A55B";
+const bandLine = (pts) => `<polyline points="${pts.map(p => f1(p[0]) + ',' + f1(p[1])).join(' ')}" fill="none" stroke="${BAND}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+const loopAt = (p, rx, ry) => `<ellipse cx="${f1(p[0])}" cy="${f1(p[1])}" rx="${rx || 9}" ry="${ry || 5}" fill="none" stroke="${BAND}" stroke-width="3.2"/>`;
+const bag = (p) => `<g transform="translate(${f1(p[0])},${f1(p[1])})"><path d="M-5 2 Q0 -6 5 2" fill="none" stroke="#8A9A96" stroke-width="2"/><rect x="-10" y="2" width="20" height="24" rx="3" fill="#B7C8C4"/></g>`;
+function draw(A, time, opt) {
+  opt = opt || {};
+  const P = poseAt(A, time), S = solve(P);
+  let s = `<line x1="10" y1="${FLOOR + 1}" x2="310" y2="${FLOOR + 1}" stroke="${C.floor}" stroke-width="2"/>`;
+  (A.props || []).forEach(pr => s += PROPS[pr[0]](pr[1]));
+  const dbs = opt.nodb ? [] : (A.db || []);
+  const dba = k => { const m = S.arms[k]; const v = sub(m.hand, m.elb); return A.dbAlong ? Math.atan2(v[1], v[0]) * 180 / Math.PI + 90 : 0; };
+  if (A.under) s += A.under(S);
+  s += leg(S.legs.f, C.far);
+  if (!A.topArm) { s += arm(S.arms.f, C.far); if (dbs.includes("f")) s += dumbbell(S.arms.f.hand, dba("f")); }
+  // torso: pelvis to chest, slightly fuller at the chest
+  const chest = add(S.hip, sc(S.tdir, L.to * 0.62));
+  s += cap(S.hip, chest, 12, 13, C.near) + cap(chest, S.sh, 13, 9, C.near) + cap(S.sh, S.neck, 5, 5, C.near);
+  s += `<circle cx="${f1(S.head[0])}" cy="${f1(S.head[1])}" r="${L.head}" fill="${C.near}"/>`;
+  s += leg(S.legs.n, C.near, true) + arm(S.arms.n, C.near, true);
+  if (A.topArm) s += arm(S.arms.f, C.near, true);
+  if (dbs.includes("n")) s += dumbbell(S.arms.n.hand, dba("n"));
+  if (A.goblet && !opt.nodb) { const m = sc(add(S.arms.n.hand, S.arms.f.hand), .5); s += dumbbell(add(m, [4, 3]), 90); }
+  if (A.over) s += A.over(S, opt);
+  return s;
+}
+// ---------- Exercises ----------
+const HY = 114;
+const hang = {n: {wa: [2, 4]}, f: {wa: [-2, 0]}};
+const A = {};
+// Squat to a chair, dumbbell held at the chest: forearms vertical, elbows under the hands.
+const gob = {n: {ra: [16, 158]}, f: {ra: [12, 156]}};
+const sqUp = {hip: [152, HY], t: 2, legs: {n: {a: [156, 204]}, f: {a: [151, 204]}}, arms: gob};
+const sqDn = {hip: [124, 157], t: 34, legs: {n: {a: [156, 204]}, f: {a: [151, 204]}}, arms: gob};
+A.squat = {props: [["chair", 90]], goblet: true, keys: [{d: 1500, p: sqUp}, {d: 500, p: sqDn}, {d: 1300, p: sqDn}, {d: 500, p: sqUp}]};
+// One-arm row, other hand on a bench: the working elbow drives back past the ribs.
+const ro1 = (arm) => ({hip: [116, 120], t: 72, head: -10, legs: {n: {a: [128, 204]}, f: {a: [110, 204]}}, arms: {f: {a: [192, 149], b: -1}, n: arm}});
+A.row1 = {props: [["bench", 178]], db: ["n"], keys: [{d: 1200, p: ro1({wa: [0, 0]})}, {d: 500, p: ro1({wa: [-92, -4]})}, {d: 1300, p: ro1({wa: [-92, -4]})}, {d: 400, p: ro1({wa: [0, 0]})}]};
+// Glute bridge: arms flat on the floor by the sides.
+const br = (y) => ({hip: [150, y], sh: [90, 199], head: 6, legs: {n: {a: [198, 202]}, f: {a: [194, 202]}}, arms: {n: {wa: [84, 90]}, f: {wa: [84, 90]}}});
+A.bridge = {props: [["mat"]], keys: [{d: 1200, p: br(194)}, {d: 600, p: br(163)}, {d: 1300, p: br(163)}, {d: 600, p: br(194)}]};
+// Incline push-up on a counter: body straight and fairly upright, hands on the edge under the chest. The elbows
+// travel back towards the ribs (never forward under the face); "s" shortens the upper arm as it turns out towards the viewer.
+const pu = (ang, s) => ({line: {a: [100, 203], ang: ang}, head: 6, legs: {n: {a: [100, 203], toe: -10}, f: {a: [100, 203], toe: -10}}, arms: {n: {a: [186, 111], b: -1, s: s}, f: {a: [183, 111], b: -1, s: s}}});
+A.push = {props: [["counter", 182]], keys: [{d: 1200, p: pu(70, 1)}, {d: 700, p: pu(60, .7)}, {d: 1100, p: pu(60, .7)}, {d: 500, p: pu(70, 1)}]};
+// Farmer carry: tall walk on the spot, weights hanging.
+const wk = (n, f, sw) => ({hip: [155, HY + 2], t: 1, legs: {n: {a: n, toe: n[1] < 200 ? 20 : 0}, f: {a: f, toe: f[1] < 200 ? 20 : 0}}, arms: {n: {wa: [-sw, -sw]}, f: {wa: [sw, sw]}}});
+A.carry = {db: ["n", "f"], dbAlong: true, keys: [
+  {d: 360, lin: true, p: wk([174, 204], [136, 203], 5)}, {d: 360, lin: true, p: wk([155, 204], [158, 190], 0)},
+  {d: 360, lin: true, p: wk([136, 203], [174, 204], -5)}, {d: 360, lin: true, p: wk([158, 190], [155, 204], 0)}]};
+// Split squat: straight down, rear knee towards the floor, upright trunk.
+const sp = (y) => ({hip: [148, y], t: 3, legs: {n: {a: [194, 204]}, f: {a: [100, 194], toe: 48}}, arms: hang});
+A.split = {db: ["n", "f"], dbAlong: true, keys: [{d: 1300, p: sp(124)}, {d: 600, p: sp(162)}, {d: 1200, p: sp(162)}, {d: 500, p: sp(124)}]};
+// Romanian deadlift: hips back, flat back, weights close to the legs.
+// The weight slides down the front of the legs: the hands follow a target on the thigh and knee (keep in step with pipeline/figure.js).
+const rd = (x, y, t, hand) => ({hip: [x, y], t: t, head: t > 30 ? -12 : 0, legs: {n: {a: [152, 204]}, f: {a: [148, 204]}}, arms: {n: {a: hand}, f: {a: [hand[0] - 2, hand[1] - 1]}}});
+const rdUp = [161, 118], rdDn = [158, 166];
+A.rdl = {db: ["n", "f"], dbAlong: true, keys: [{d: 1500, p: rd(150, HY, 0, rdUp)}, {d: 600, p: rd(122, 122, 68, rdDn)}, {d: 1300, p: rd(122, 122, 68, rdDn)}, {d: 500, p: rd(150, HY, 0, rdUp)}]};
+// Seated shoulder press, seen from the side: elbows under the hands, press straight up.
+const ps = (u, f, s) => ({hip: [116, 158], t: 0, legs: {n: {a: [162, 204]}, f: {a: [158, 204]}}, arms: {n: {wa: [u, f], s: s}, f: {wa: [u - 4, f - 2], s: s}}});
+A.press = {props: [["chair", 90]], db: ["n", "f"], keys: [{d: 700, p: ps(40, 172, .8)}, {d: 700, p: ps(95, 174, .45)}, {d: 500, p: ps(166, 172, 1)}, {d: 700, p: ps(166, 172, 1)}, {d: 800, p: ps(95, 174, .45)}, {d: 500, p: ps(40, 172, .8)}]};
+// Bent-over row: flat back at about 50°, both elbows drive back.
+const r2 = (u, f) => ({hip: [128, 120], t: 52, head: -12, legs: {n: {a: [146, 204]}, f: {a: [141, 204]}}, arms: {n: {wa: [u, f]}, f: {wa: [u - 3, f - 2]}}});
+A.row2 = {db: ["n", "f"], keys: [{d: 1200, p: r2(0, 0)}, {d: 500, p: r2(-88, -6)}, {d: 1300, p: r2(-88, -6)}, {d: 500, p: r2(0, 0)}]};
+// Side plank on the knees: elbow under the shoulder, lift the hips into one line.
+const pk = (y) => ({hip: [142, y], sh: [196, 172], face: -1, head: 0, legs: {n: {a: [92, 196], b: 1, ss: .25}, f: {a: [92, 196], b: 1, ss: .25}}, arms: {n: {wa: [0, 90], s: 1.03}, f: {wa: [-66, -66]}}});
+A.plank = {props: [["mat"]], keys: [{d: 1100, p: pk(197)}, {d: 600, p: pk(185)}, {d: 2000, p: pk(185)}, {d: 500, p: pk(197)}]};
+// Balance at the counter.
+const ol = (x, f, toe) => ({hip: [x, HY], t: 0, legs: {n: {a: [156, 204]}, f: {a: f, toe: toe || 0}}, arms: {n: {a: [192, 113], b: 1}, f: {wa: [-3, 0]}}});
+A.oneleg = {props: [["counter", 188]], keys: [{d: 900, p: ol(156, [151, 204])}, {d: 600, p: ol(157, [142, 166], 30)}, {d: 1600, p: ol(156, [142, 166], 30)}, {d: 600, p: ol(157, [142, 166], 30)}, {d: 600, p: ol(156, [151, 204])}]};
+A.clock = {props: [["counter", 188]], keys: [{d: 700, p: ol(156, [152, 194], 20)}, {d: 600, p: ol(155, [190, 203])}, {d: 600, p: ol(156, [152, 194], 20)}, {d: 600, p: ol(157, [118, 202], 10)}]};
+
+// ---------- Variants for her version and equipment ----------
+const knees = S => sc(add(S.legs.n.knee, S.legs.f.knee), .5);
+const crossed = {n: {ra: [8, 150]}, f: {ra: [4, 148]}};
+A.squat_l1 = Object.assign({}, A.squat, {goblet: false, keys: A.squat.keys.map(k => ({d: k.d, p: Object.assign({}, k.p, {arms: crossed})}))});
+A.squat_band = Object.assign({}, A.squat_l1, {over: S => loopAt(add(knees(S), [0, 6]), 8, 4)});
+A.bridge_db = Object.assign({}, A.bridge, {over: S => dumbbell(add(S.hip, [0, -12]), 0)});
+A.bridge_band = Object.assign({}, A.bridge, {over: S => loopAt(add(knees(S), [-6, 3]), 8, 4)});
+const pw = (ang) => ({line: {a: [118, 204], ang: ang}, head: 0, legs: {n: {a: [118, 204], toe: -10}, f: {a: [118, 204], toe: -10}}, arms: {n: {a: [206, 92], b: -1}, f: {a: [206, 88], b: -1}}});
+A.pushwall = {props: [["wall", 210]], keys: [{d: 1200, p: pw(73)}, {d: 600, p: pw(63)}, {d: 1200, p: pw(63)}, {d: 500, p: pw(73)}]};
+PROPS.wall = x => `<rect x="${x}" y="20" width="14" height="${FLOOR - 20}" fill="${C.prop}"/>`;
+A.carry_bag = Object.assign({}, A.carry, {db: [], over: S => bag(add(S.arms.n.hand, [0, -2]))});
+A.carry_suitcase = Object.assign({}, A.carry, {db: ["n"]});
+// Band row: band around a closed door handle, pull the elbows back.
+const brw = (u, f) => ({hip: [130, HY + 2], t: -4, legs: {n: {a: [140, 204]}, f: {a: [120, 204]}}, arms: {n: {wa: [u, f]}, f: {wa: [u - 3, f - 2]}}});
+A.row1_band = {props: [["door", 262]], over: S => bandLine([S.arms.n.hand, [262, 118]]), keys: [{d: 1100, p: brw(80, 90)}, {d: 500, p: brw(-35, 88)}, {d: 1300, p: brw(-35, 88)}, {d: 500, p: brw(80, 90)}]};
+PROPS.door = x => `<g><rect x="${x}" y="30" width="16" height="${FLOOR - 30}" fill="${C.prop}"/><rect x="${x - 6}" y="114" width="8" height="5" rx="2" fill="${C.prop2}"/></g>`;
+// Band good morning: band under the feet and over the shoulders.
+const gm = (x, y, t) => Object.assign(rd(x, y, t, rdUp), {arms: {n: {ra: [22, 172]}, f: {ra: [18, 170]}}});
+A.rdl_band = {over: S => bandLine([add(S.legs.n.ank, [4, 3]), S.arms.n.hand]), keys: [{d: 1500, p: gm(150, HY, 0)}, {d: 600, p: gm(124, 121, 62)}, {d: 1300, p: gm(124, 121, 62)}, {d: 500, p: gm(150, HY, 0)}]};
+// Band shoulder press, standing on the band.
+const sps = (u, f, s) => ({hip: [150, HY], t: 0, legs: {n: {a: [154, 204]}, f: {a: [148, 204]}}, arms: {n: {wa: [u, f], s: s}, f: {wa: [u - 4, f - 2], s: s}}});
+A.press_band = {under: S => bandLine([add(S.legs.n.ank, [4, 4]), S.arms.n.hand]), keys: [{d: 700, p: sps(40, 172, .8)}, {d: 700, p: sps(95, 174, .45)}, {d: 500, p: sps(166, 172, 1)}, {d: 700, p: sps(166, 172, 1)}, {d: 800, p: sps(95, 174, .45)}, {d: 500, p: sps(40, 172, .8)}]};
+A.press_stand = Object.assign({}, A.press_band, {under: null, db: ["n", "f"]});
+// Band pull-apart: arms straight ahead at chest height, then out to the sides (seen from the side the arms shorten).
+const pa = (s) => ({hip: [150, HY], t: 0, legs: {n: {a: [154, 204]}, f: {a: [148, 204]}}, arms: {n: {wa: [88, 88], s: s}, f: {wa: [86, 86], s: s}}});
+A.row2_band = {over: S => bandLine([S.arms.f.hand, S.arms.n.hand]), keys: [{d: 1100, p: pa(1)}, {d: 600, p: pa(.18)}, {d: 1300, p: pa(.18)}, {d: 500, p: pa(1)}]};
+// Full side plank: legs straight, feet stacked.
+const pkf = (y) => ({hip: [140, y], sh: [196, 172], face: -1, head: 0, legs: {n: {a: [52, 203], toe: 90}, f: {a: [52, 203], toe: 90}}, arms: {n: {wa: [0, 90], s: 1.03}, f: {wa: [-66, -66]}}});
+A.plank_full = {props: [["mat"]], keys: [{d: 1100, p: pkf(200)}, {d: 600, p: pkf(188)}, {d: 2000, p: pkf(188)}, {d: 500, p: pkf(200)}]};
+// Pick the animation for an exercise, her level and her equipment.
+function pick(id, lv, eq) {
+  const has = k => A[k] ? k : null;
+  if (eq === "band") return has(id + "_band") || (id === "carry" ? "carry_bag" : id);
+  if (id === "squat" && lv === 1) return "squat_l1";
+  if (id === "push" && lv === 1 && eq !== "gym") return "pushwall";
+  if (id === "bridge" && lv === 2 && eq === "db") return "bridge_db";
+  if (id === "carry" && lv === 3) return "carry_suitcase";
+  if (id === "press" && lv === 3 && eq === "db") return "press_stand";
+  if (id === "plank" && (lv === 3 || eq === "gym")) return lv === 3 ? "plank_full" : id;
+  return id;
+}
+window.LFL_ANIM = {A, draw, FLOOR, pick};
+})();
+
+</script>
+<script>
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const KEY = "lfl-plan-v2";
+const S = Object.assign({profile: null, week: 1, slot: 0, sets: {}, w: {}, done: {}, adj: {}, ci: {}, chair: {}, cal: [1, 4]}, JSON.parse(localStorage.getItem(KEY) || "{}"));
+const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+function track(name, params) { if (window.gtag) gtag("event", name, params || {}); }
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+
+// ---------- Exercise library: three levels (home, dumbbells), plus band and gym versions ----------
+const EX = {
+  A: [
+    {id: "squat", main: true, lv: [
+        ["Sit-to-stand", "Sit back to a chair and stand up without using your hands."],
+        ["Goblet squat to a chair", "Hold one dumbbell at your chest. Sit back until you touch the chair, then stand."],
+        ["Goblet squat", "Hold one dumbbell at your chest. Squat as low as feels good, without the chair."]],
+      band: ["Sit-to-stand, band over the knees", "A loop band just above the knees: push gently out against it as you stand."],
+      gym: ["Leg press", "Feet hip-width on the plate. Lower until your knees are at about a right angle, then press."],
+      cues: ["Feet hip-width, toes slightly out", "Knees follow your toes", "Push the floor away to stand"],
+      why: "Getting up from a chair is a leg-strength task. The 30-second chair stand is a standard test of it after 60.", src: "Jones et al., 1999"},
+    {id: "row1", lv: [
+        ["Supported one-arm row, light", "One hand and knee on a chair. Pull a light dumbbell to your hip."],
+        ["One-arm row", "One hand on a chair. Pull the dumbbell to your hip, elbow close."],
+        ["One-arm row, heavier and slower", "Same as before with a heavier dumbbell: lower it over 3 seconds."]],
+      band: ["Band row", "Band around a closed door handle or your feet. Pull your elbows back, squeeze your shoulder blades."],
+      gym: ["Seated cable row", "Sit tall. Pull the handle to your belly, elbows close."],
+      cues: ["Back flat, neck long", "Lead with the elbow", "Pause at the top"],
+      why: "Pulling strength is what lifts a bag into the car and keeps your shoulders from rounding forward.", src: ""},
+    {id: "bridge", lv: [
+        ["Glute bridge", "Lie on your back, knees bent. Lift your hips until your body makes a straight line."],
+        ["Glute bridge with a dumbbell", "Rest a dumbbell on your hips and hold it there as you lift."],
+        ["Single-leg bridge", "One foot on the floor, the other knee pulled in. Lift with one leg."]],
+      band: ["Glute bridge, band over the knees", "A loop band above the knees: keep your knees pushing out as you lift."],
+      gym: ["Hip thrust", "Shoulders on a bench, a bar or dumbbell on your hips. Lift until your hips are level."],
+      cues: ["Squeeze your bottom at the top", "Ribs down, don't arch", "Lower slowly"],
+      why: "Strong hips carry you up stairs and share the work your lower back would otherwise do.", src: ""},
+    {id: "push", lv: [
+        ["Wall push-up", "Hands on a wall at shoulder height. Lower your chest towards it and push back."],
+        ["Incline push-up", "Hands on a kitchen counter. Lower your chest towards it, body straight."],
+        ["Low incline push-up", "Hands on a sturdy chair or a low step. When that's easy: on your knees on the floor."]],
+      band: ["Incline push-up", "Hands on a kitchen counter. Lower your chest towards it, body straight."],
+      gym: ["Chest press machine", "Handles at chest height. Press out, then return slowly."],
+      cues: ["Body in one straight line", "Elbows at about 45°", "Breathe out as you push"],
+      why: "Pushing strength is how you get yourself up off the floor, and how you catch yourself if you trip.", src: ""},
+    {id: "carry", carry: true, lv: [
+        ["Farmer carry", "A light dumbbell in each hand. Walk tall for the time, then put them down with care."],
+        ["Farmer carry, heavier", "Heavier dumbbells. Walk tall, shoulders down."],
+        ["Suitcase carry", "One heavy dumbbell on one side only. Walk without leaning. Switch sides each set."]],
+      band: ["Bag carry", "Two shopping bags with water bottles in them. Walk tall for the time."],
+      gym: ["Farmer carry with kettlebells", "Heavier kettlebells or dumbbells. Walk tall, shoulders down."],
+      cues: ["Stand tall, don't lean", "Grip hard", "Small steady steps"],
+      why: "Grip and trunk strength for carrying shopping, laundry and little ones.", src: ""}
+  ],
+  B: [
+    {id: "split", lv: [
+        ["Supported split squat", "One foot forward, one back, a hand on a chair. Lower a little, then rise."],
+        ["Split squat", "Hands on hips. Lower until your back knee is a few inches off the floor."],
+        ["Split squat with dumbbells", "A dumbbell in each hand. Lower with control."]],
+      band: ["Split squat", "Hold a chair if you need it. Lower until your back knee is a few inches off the floor."],
+      gym: ["Split squat with dumbbells", "A dumbbell in each hand, or a single-leg press on the machine."],
+      cues: ["Weight in the front heel", "Upright chest", "Do all reps on one side, then switch"],
+      why: "One-leg strength is what stairs, kerbs and catching your balance use.", src: ""},
+    {id: "rdl", main: true, lv: [
+        ["Hip hinge with a broomstick", "Hold a broomstick along your back. Push your hips back with a long, flat back, then stand."],
+        ["Romanian deadlift", "Dumbbells in front of your thighs. Push your hips back and lower them to just below your knees."],
+        ["Romanian deadlift, heavier", "Heavier dumbbells. Lower over 3 seconds, stand up with intent."]],
+      band: ["Band good morning", "Stand on a band, loop over your neck and shoulders. Hinge at the hips and stand."],
+      gym: ["Romanian deadlift with a bar", "Ask a trainer to check your form the first time."],
+      cues: ["Soft knees", "Hips go back, not down", "Weights stay close to your legs"],
+      why: "Hinging under load puts healthy stress on your hips and spine. In a trial with postmenopausal women with low bone mass, supervised heavy lifting improved spine bone density.", src: "Watson et al., 2018"},
+    {id: "press", lv: [
+        ["Seated shoulder press, light", "Sit tall. Press light dumbbells from shoulder height up and slightly forward."],
+        ["Seated shoulder press", "Sit tall. Press the dumbbells up, lower to shoulder height."],
+        ["Standing shoulder press", "Stand, ribs down, bottom squeezed. Press up, lower slowly."]],
+      band: ["Band shoulder press", "Stand on the band, handles at your shoulders. Press up."],
+      gym: ["Shoulder press machine", "Seat so the handles are at shoulder height. Press up."],
+      cues: ["Don't arch your back", "Press up and slightly forward", "If overhead hurts, press at an incline instead"],
+      why: "Lifting things to a shelf or into an overhead locker, without a pinch in the shoulder.", src: ""},
+    {id: "row2", lv: [
+        ["Chest-supported row", "Lie chest-down on a bench or lean on a counter. Pull light dumbbells to your ribs."],
+        ["Bent-over row", "Hinge forward, back flat. Pull both dumbbells to your ribs."],
+        ["Bent-over row, pause at the top", "Same row, hold each rep for a second at the top."]],
+      band: ["Band pull-apart", "Hold a band at chest height, arms straight. Pull it apart until it touches your chest."],
+      gym: ["Lat pulldown", "Pull the bar to your upper chest, elbows down and back."],
+      cues: ["Shoulders away from your ears", "Squeeze your shoulder blades", "Lower slowly"],
+      why: "A second pull for upper-back strength, which balances all the forward work of daily life.", src: ""},
+    {id: "plank", plank: true, lv: [
+        ["Side plank on your knees", "On your side, elbow under your shoulder, knees bent. Lift your hips and hold."],
+        ["Side plank on your knees, top arm up", "Same plank, reach the top arm to the ceiling."],
+        ["Full side plank", "Legs straight, feet stacked or staggered. Lift and hold."]],
+      band: ["Side plank on your knees", "On your side, elbow under your shoulder, knees bent. Lift your hips and hold."],
+      gym: ["Side plank", "On a mat. Knees bent or legs straight."],
+      cues: ["Hips in line with your shoulders", "Breathe", "Both sides"],
+      why: "The side of your trunk keeps you steady when you're carrying something on one side.", src: ""}
+  ]
+};
+
+const BAL = [
+  [["Stand on one leg", "Next to the counter, fingertips on it. 20 seconds each side, twice."],
+   ["Heel-to-toe stand", "One foot right in front of the other, holding the counter lightly. 20 seconds, then switch feet."],
+   ["Side steps", "Ten steps sideways along the counter and back."]],
+  [["Stand on one leg", "Next to the counter, hands hovering above it. 30 seconds each side, twice."],
+   ["Heel-to-toe walk", "Ten steps along the counter, heel touching toe. Turn and walk back."],
+   ["Clock reach", "On one leg, tap the other foot forward, sideways and back. 5 each way, each side."]],
+  [["Stand on one leg, eyes moving", "No hands. Turn your head slowly left and right. 30 seconds each side."],
+   ["Heel-to-toe walk, head turns", "Ten steps along the counter while turning your head side to side."],
+   ["Single-leg reach", "On one leg, reach a hand towards the floor in front, stand tall. 6 each side."]]
+];
+
+const PHASES = [
+  {n: 1, name: "Learn the moves", wks: [1, 4], reps: "10–12", eff: 6, left: 4, txt: "Light enough that every rep looks the same. You're learning the movements and teaching your body to expect training."},
+  {n: 2, name: "Build", wks: [5, 8], reps: "8–12", eff: 7, left: 3, txt: "A bit heavier and a bit more. Go up when the rule says so."},
+  {n: 3, name: "Get stronger", wks: [9, 12], reps: "6–10", eff: 8, left: 2, txt: "Heavier, with fewer reps and longer rests. This is where strength really moves."}
+];
+const TIPS = [
+  "Week 1: go lighter than you think. The goal is to finish wanting more.",
+  "Week 2: write down your weights. Next week you'll want to know.",
+  "Week 3: notice how you feel the day after. Mild soreness is normal and fades.",
+  "Week 4: milestone week. Redo the chair test.",
+  "Week 5: phase 2. Slightly heavier, and with 30 minutes, a third set.",
+  "Week 6: try the rule. Top of the range on every set? Go up next time.",
+  "Week 7: protein check: is there some at every meal?",
+  "Week 8: milestone week. Chair test again, and compare with week 1.",
+  "Week 9: phase 3. Fewer reps, heavier weights, longer rests.",
+  "Week 10: lower slowly. The lowering half builds a lot of strength.",
+  "Week 11: if one exercise has stalled, try its harder version for a week.",
+  "Week 12: final chair test. Then start again at phase 2 with your new weights."
+];
+
+const phaseOf = w => PHASES[w <= 4 ? 0 : w <= 8 ? 1 : 2];
+const slotsFor = w => S.profile.days === 3 ? (w % 2 ? ["A", "B", "A"] : ["B", "A", "B"]) : ["A", "B"];
+function setsFor(w, i) {
+  const p = phaseOf(w).n, long = S.profile.time === 30;
+  if (p === 1) return 2;
+  if (p === 2) return long ? 3 : 2;
+  return long ? 3 : (i < 2 ? 3 : 2);
+}
+function lvlFor(ex) { return Math.max(1, Math.min(3, S.profile.lvl + (S.adj[ex.id] || 0))); }
+function repsFor(ex, w, lv) {
+  const p = phaseOf(w);
+  if (ex.carry) return ["30 seconds", "40 seconds", "45 seconds"][p.n - 1];
+  if (ex.plank) return [15, 20, 30][lv - 1] + (p.n - 1) * 5 + " seconds each side";
+  return p.reps + " reps" + (ex.id === "split" ? " each side" : "");
+}
+
+// ---------- Quiz ----------
+const Q = {safety: []};
+function quizState() {
+  $$(".q").forEach(q => {
+    const k = q.dataset.q;
+    q.querySelectorAll(".opts button").forEach(b => {
+      b.classList.toggle("on", k === "safety" ? Q.safety.includes(b.dataset.v) : String(Q[k]) === b.dataset.v);
+    });
+  });
+  const flagged = Q.safety.some(v => v !== "none") || Q.joints === "2";
+  $("#safety-note").hidden = !flagged;
+  $("#quiz-go").disabled = !(Q.safety.length && Q.exp && Q.joints && Q.equip && Q.time && Q.days);
+}
+$$(".q .opts button").forEach(b => b.onclick = () => {
+  const k = b.closest(".q").dataset.q, v = b.dataset.v;
+  if (k === "safety") {
+    if (v === "none") Q.safety = ["none"];
+    else { Q.safety = Q.safety.filter(x => x !== "none"); Q.safety = Q.safety.includes(v) ? Q.safety.filter(x => x !== v) : [...Q.safety, v]; }
+  } else Q[k] = v;
+  quizState();
+});
+$("#quiz-go").onclick = () => {
+  let lvl = +Q.exp - (Q.joints === "0" ? 0 : 1);
+  if (Q.safety.some(v => v !== "none")) lvl = Math.min(lvl, 1);
+  S.profile = {lvl: Math.max(1, lvl), equip: Q.equip, time: +Q.time, days: +Q.days, flags: Q.safety.filter(v => v !== "none"), joints: +Q.joints, ans: Object.assign({}, Q, {safety: [...Q.safety]})};
+  S.adj = {}; S.cal = S.profile.days === 3 ? [1, 3, 5] : [1, 4];
+  save(); track("plan_setup", {level: S.profile.lvl, equip: S.profile.equip, days: S.profile.days});
+  boot(); window.scrollTo(0, 0);
+};
+$("#redo").onclick = () => {
+  Object.assign(Q, S.profile.ans || {});
+  $("#app").hidden = true; $("#quiz").hidden = false; quizState();
+};
+
+// ---------- Today ----------
+const LV = ["", "Foundations", "Builder", "Strong"], EQ = {db: "Home, dumbbells", band: "Home, band", gym: "Gym"};
+function renderProfile() {
+  const p = S.profile;
+  $("#prof").innerHTML = `<span class="chip">Level ${p.lvl}: ${LV[p.lvl]}</span> <span class="chip">${EQ[p.equip]}</span> <span class="chip">${p.days} × ${p.time} min</span>`;
+}
+function renderPhase() {
+  const w = S.week, p = phaseOf(w);
+  $("#phase").innerHTML = `<div class="k">Phase ${p.n} of 3 · weeks ${p.wks[0]}–${p.wks[1]}</div><h2>${p.name}</h2><p>${p.txt}</p><p><b>Effort ${p.eff} out of 10</b>: stop each set with about ${p.left} reps left in the tank.</p><p style="opacity:.85">${TIPS[w - 1]}</p>`;
+}
+function renderSlots() {
+  const sl = slotsFor(S.week);
+  if (S.slot >= sl.length) S.slot = 0;
+  $("#slots").innerHTML = sl.map((d, i) => `<button data-i="${i}" class="${i === S.slot ? "on" : ""} ${S.done[S.week + "-" + i] ? "done" : ""}">Session ${i + 1} · Day ${d}</button>`).join("");
+  $$("#slots button").forEach(b => b.onclick = () => { S.slot = +b.dataset.i; save(); renderToday(); });
+}
+function lastWeight(id, w) {
+  for (let x = w - 1; x >= 1; x--) { const v = Object.keys(S.w).filter(k => k.startsWith(x + "-") && k.endsWith("-" + id)).map(k => +S.w[k]).filter(Boolean); if (v.length) return Math.max(...v); }
+  return null;
+}
+function renderToday() {
+  renderPhase(); renderSlots();
+  const w = S.week, day = slotsFor(w)[S.slot], eq = S.profile.equip, tag = w + "-" + S.slot;
+  $("#list").innerHTML = EX[day].map((ex, i) => {
+    const lv = lvlFor(ex), base = ex.lv[lv - 1], cur = eq === "db" ? base : ex[eq];
+    const name = cur[0], desc = cur[1];
+    const others = ["db", "band", "gym"].filter(e => e !== eq).map(e => `<b>${EQ[e]}:</b> ${e === "db" ? base[0] : ex[e][0]}`).join(" · ");
+    const n = setsFor(w, i), last = lastWeight(ex.id, w), adj = S.adj[ex.id] || 0;
+    const boxes = Array.from({length: n}, (_, s) => `<label class="set"><input type="checkbox" data-k="${tag}-${ex.id}-${s}" ${S.sets[tag + "-" + ex.id + "-" + s] ? "checked" : ""}> Set ${s + 1}</label>`).join("");
+    const wt = eq === "band" || ex.plank ? "" : `<label class="wt">kg <input type="number" inputmode="decimal" min="0" step="0.5" data-w="${tag}-${ex.id}" value="${S.w[tag + "-" + ex.id] || ""}" placeholder="${last ? "last: " + last : ""}"></label>`;
+    return `<article class="ex"><div class="exhead"><div class="num">${i + 1}</div><div><h3>${esc(name)}${adj ? `<span class="tag">${adj < 0 ? "easier" : "harder"}</span>` : ""}</h3><p class="reps">${n} sets × ${repsFor(ex, w, lv)} · effort ${phaseOf(w).eff}</p></div></div>
+      <p class="d">${esc(desc)}</p>
+      ${LFL_ANIM.A[ex.id] ? `<button class="how" data-anim="${ex.id}">▶ Show me how</button><div class="anim" data-for="${LFL_ANIM.pick(ex.id, lv, eq)}" hidden><svg viewBox="0 0 320 240" role="img" aria-label="Animation of ${esc(name)}"></svg><p>${eq === "gym" && ["squat", "row1", "bridge", "push", "press", "row2"].includes(ex.id) ? "Shows the free-weight version. The machine follows the same movement." : "Your version: " + esc(name) + "."}</p></div>` : ""}
+      <ul class="cues">${ex.cues.map(c => `<li>${esc(c)}</li>`).join("")}</ul>
+      <p class="why"><b>Why it matters:</b> ${esc(ex.why)}${ex.src ? ` <span class="src">(${ex.src})</span>` : ""}</p>
+      <p class="swap">${others}</p>
+      <div class="adj" data-id="${ex.id}"><button data-a="-1" class="${adj < 0 ? "on" : ""}">Easier</button><button data-a="0" class="${adj === 0 ? "on" : ""}">My level</button><button data-a="1" class="${adj > 0 ? "on" : ""}">Harder</button></div>
+      <div class="row">${boxes}${wt}</div></article>`;
+  }).join("");
+  $$("#list input[type=checkbox]").forEach(c => c.onchange = () => { S.sets[c.dataset.k] = c.checked ? 1 : 0; save(); if (c.checked) startTimerIfOpen(); });
+  $$("#list input[type=number]").forEach(c => c.onchange = () => { S.w[c.dataset.w] = c.value; save(); });
+  $$("#list .adj button").forEach(b => b.onclick = () => { S.adj[b.parentNode.dataset.id] = +b.dataset.a; save(); renderToday(); });
+  const bl = BAL[S.profile.lvl - 1], nb = S.profile.time === 30 ? 3 : 2, off = (w + S.slot) % 3;
+  const picks = Array.from({length: nb}, (_, k) => bl[(off + k) % 3]);
+  $("#balance").innerHTML = `<h3>3 · Balance, 3 minutes</h3><p class="muted">Next to a kitchen counter or a sturdy chair. Exercise that trains balance, walking and strength reduces falls in people over 60 (Sherrington et al., 2019).</p><ul>${picks.map(b => { const id = /one leg/i.test(b[0]) ? "oneleg" : /clock/i.test(b[0]) ? "clock" : ""; return `<li><b>${b[0]}.</b> ${b[1]}${id ? `<br><button class="how" style="margin-top:6px" data-anim="${id}">▶ Show me how</button><div class="anim" data-for="${id}" hidden><svg viewBox="0 0 320 240" role="img" aria-label="Animation of ${b[0]}"></svg></div>` : ""}</li>`; }).join("")}</ul>`;
+  $$("#list .how, #balance .how").forEach(b => b.onclick = () => { const box = b.nextElementSibling; box.hidden = !box.hidden; b.textContent = box.hidden ? "▶ Show me how" : "Hide"; if (!box.hidden) track("animation_open", {exercise: b.dataset.anim}); animLoop(); });
+  const d = S.done[tag];
+  $("#finish").textContent = d ? "Session done ✓" : "Finish session";
+  $("#fin-msg").textContent = d ? "Logged on " + d + ". See you next session." : "";
+}
+$("#finish").onclick = () => {
+  const tag = S.week + "-" + S.slot;
+  S.done[tag] = S.done[tag] ? "" : new Date().toLocaleDateString();
+  if (!S.done[tag]) delete S.done[tag]; else track("session_done", {week: S.week});
+  save(); renderToday(); renderProgress();
+};
+function goWeek(w) { S.week = Math.max(1, Math.min(12, w)); S.slot = 0; save(); $("#wk-num").textContent = S.week; renderToday(); renderProgress(); }
+$("#wk-prev").onclick = () => goWeek(S.week - 1);
+$("#wk-next").onclick = () => goWeek(S.week + 1);
+
+// ---------- Plan tab ----------
+function renderPlan() {
+  $("#phases").innerHTML = PHASES.map(p => `<div class="why" style="margin-top:10px"><b>Weeks ${p.wks[0]}–${p.wks[1]} · ${p.name}</b><br>${p.reps} reps · effort ${p.eff} · ${p.n === 1 ? "2 sets" : p.n === 2 ? "2 sets (3 with 30 minutes)" : "3 sets on the first two exercises (3 on all with 30 minutes)"}<br><span class="src">${p.txt}</span></div>`).join("");
+  const names = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+  $("#cal-days").innerHTML = names.map((n, i) => `<button data-d="${i + 1}" class="${S.cal.includes(i + 1) ? "on" : ""}">${n}</button>`).join("");
+  $$("#cal-days button").forEach(b => b.onclick = () => { const d = +b.dataset.d; S.cal = S.cal.includes(d) ? S.cal.filter(x => x !== d) : [...S.cal, d].sort(); save(); renderPlan(); });
+}
+$("#cal-go").onclick = () => {
+  if (!S.cal.length) { $("#cal-msg").textContent = "Pick at least one day."; return; }
+  const [hh, mm] = $("#cal-time").value.split(":").map(Number), pad = n => String(n).padStart(2, "0");
+  const now = new Date(), stamp = now.toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+  const ev = S.cal.map(d => {
+    const t = new Date(now); t.setHours(hh, mm, 0, 0);
+    while (((t.getDay() + 6) % 7) + 1 !== d || t < now) t.setDate(t.getDate() + 1);
+    const f = x => x.getFullYear() + pad(x.getMonth() + 1) + pad(x.getDate()) + "T" + pad(x.getHours()) + pad(x.getMinutes()) + "00";
+    const e = new Date(t.getTime() + S.profile.time * 60000);
+    return ["BEGIN:VEVENT", "UID:lfl-" + d + "-" + stamp + "@liftforlater.com", "DTSTAMP:" + stamp, "DTSTART:" + f(t), "DTEND:" + f(e), "RRULE:FREQ=WEEKLY;COUNT=12", "SUMMARY:Strength session (Lift For Later)", "DESCRIPTION:Your plan: https://liftforlater.com/plan", "END:VEVENT"].join("\r\n");
+  });
+  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Lift For Later//Plan//EN", ...ev, "END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics], {type: "text/calendar"})); a.download = "lift-for-later-sessions.ics";
+  document.body.appendChild(a); a.click(); a.remove();
+  $("#cal-msg").textContent = "Downloaded. Open the file to add the sessions to your calendar."; track("calendar_added");
+};
+
+// ---------- Progress ----------
+function weekDone(w) { const sl = slotsFor(w); return sl.filter((_, i) => S.done[w + "-" + i]).length; }
+function renderProgress() {
+  if (!S.profile) return;
+  $("#weeks").innerHTML = Array.from({length: 12}, (_, i) => { const w = i + 1, n = weekDone(w), t = slotsFor(w).length;
+    return `<div class="wcell ${w === S.week ? "cur" : ""} ${n >= t ? "full" : n ? "part" : ""}" data-w="${w}"><b>${w}</b>${n}/${t}</div>`; }).join("");
+  $$("#weeks .wcell").forEach(c => c.onclick = () => { goWeek(+c.dataset.w); tab("today"); });
+  const ms = [[4, "Moves learned"], [8, "Built"], [12, "Stronger"]];
+  $("#miles").innerHTML = ms.map(([w, n]) => { let need = 0, got = 0; for (let x = 1; x <= w; x++) { need += slotsFor(x).length; got += weekDone(x); }
+    const ok = got >= Math.ceil(need * .75); return `<div class="mile ${ok ? "got" : ""}"><b>Week ${w}</b>${n}<br><span>${got}/${need} sessions</span></div>`; }).join("");
+  $("#chair").innerHTML = [1, 4, 8, 12].map(w => `<label class="time">Week ${w} <input class="num-in" type="number" inputmode="numeric" min="0" max="60" data-c="${w}" value="${S.chair[w] || ""}" placeholder="stands"></label>`).join("") +
+    (S.chair[1] && Object.keys(S.chair).some(k => k > 1 && S.chair[k]) ? `<p class="why"><b>Change since week 1:</b> ${(() => { const k = Math.max(...Object.keys(S.chair).filter(k => S.chair[k]).map(Number)); const d = S.chair[k] - S.chair[1]; return (d >= 0 ? "+" : "") + d + " stands by week " + k; })()}</p>` : "");
+  $$("#chair input").forEach(c => c.onchange = () => { S.chair[c.dataset.c] = +c.value || ""; save(); renderProgress(); });
+  $("#ci-wk").textContent = S.week;
+  const ci = S.ci[S.week] || {};
+  $$(".scale").forEach(sc => { const k = sc.dataset.ci, lab = sc.dataset.labels ? sc.dataset.labels.split("|") : ["1", "2", "3", "4", "5"];
+    sc.innerHTML = lab.map((l, i) => `<button data-v="${i + 1}" class="${ci[k] === i + 1 ? "on" : ""}" style="${sc.dataset.labels ? "width:auto;padding:0 12px" : ""}">${l}</button>`).join("");
+    sc.querySelectorAll("button").forEach(b => b.onclick = () => { S.ci[S.week] = Object.assign({}, S.ci[S.week], {[k]: +b.dataset.v}); save(); renderProgress(); }); });
+  $("#ci-tip").textContent = ci.joints === 3 ? "Sore joints: use the easier versions this week, and see a doctor or physiotherapist if it keeps coming back." : (ci.sleep && ci.sleep <= 2) || (ci.energy && ci.energy <= 2) ? "A tough week. Do the shorter bad-day version (see Learn) and keep effort at 6." : "";
+  $("#chart").innerHTML = chart(["squat", "rdl"].map(id => Array.from({length: 12}, (_, i) => { const v = Object.keys(S.w).filter(k => k.startsWith(i + 1 + "-") && k.endsWith("-" + id)).map(k => +S.w[k]).filter(Boolean); return v.length ? Math.max(...v) : null; })), ["Day A, exercise 1", "Day B, exercise 2"], "kg");
+  $("#chart2").innerHTML = chart(["energy", "sleep"].map(k => Array.from({length: 12}, (_, i) => (S.ci[i + 1] || {})[k] || null)), ["Energy", "Sleep"], "1–5", 5);
+}
+function chart(series, labels, unit, fixedMax) {
+  const W = 640, H = 220, L = 34, R = 12, T = 14, B = 30, cols = ["#2F5862", "#C9A46A"];
+  const vals = series.flat().filter(v => v != null);
+  if (!vals.length) return `<p class="small">Nothing logged yet. It fills in as you go.</p>`;
+  const max = fixedMax || Math.max(...vals) * 1.15, x = i => L + i * (W - L - R) / 11, y = v => T + (H - T - B) * (1 - v / max);
+  let s = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${labels.join(" and ")} by week">`;
+  for (let i = 0; i < 12; i++) s += `<text x="${x(i)}" y="${H - 10}" font-size="12" text-anchor="middle" fill="#56635F">${i + 1}</text>`;
+  s += `<text x="4" y="${T + 4}" font-size="12" fill="#56635F">${unit}</text><line x1="${L}" y1="${H - B}" x2="${W - R}" y2="${H - B}" stroke="rgba(34,48,47,.15)"/>`;
+  series.forEach((ser, j) => { const pts = ser.map((v, i) => v == null ? null : [x(i), y(v)]).filter(Boolean);
+    if (pts.length > 1) s += `<polyline fill="none" stroke="${cols[j]}" stroke-width="3" stroke-linejoin="round" points="${pts.map(p => p.join(",")).join(" ")}"/>`;
+    pts.forEach(p => s += `<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="${cols[j]}"/>`); });
+  s += `</svg><p class="small">${labels.map((l, j) => `<span style="color:${cols[j]};font-weight:800">●</span> ${l}`).join(" &nbsp; ")}</p>`;
+  return s;
+}
+$("#reset").onclick = () => { if (confirm("Clear all your sessions, weights and check-ins on this device?")) { const p = S.profile; Object.assign(S, {week: 1, slot: 0, sets: {}, w: {}, done: {}, adj: {}, ci: {}, chair: {}}); S.profile = p; save(); boot(); } };
+
+// ---------- Tabs ----------
+function tab(name) { $$(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === name)); $$("[data-panel]").forEach(p => p.hidden = p.dataset.panel !== name); }
+$$(".tabs button").forEach(b => b.onclick = () => tab(b.dataset.tab));
+
+// ---------- Rest timer ----------
+let secs = 90, left = 90, iv = null;
+const fmt = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+$("#t-toggle").onclick = () => { const p = $("#t-panel"); p.hidden = !p.hidden; $("#t-toggle").textContent = p.hidden ? "Rest timer" : "Hide timer"; };
+$$("#t-choices button").forEach(b => b.onclick = () => { $$("#t-choices button").forEach(x => x.classList.remove("on")); b.classList.add("on"); secs = left = +b.dataset.s; stopTimer(); $("#t-clock").textContent = fmt(left); });
+function stopTimer() { clearInterval(iv); iv = null; $("#t-panel").classList.remove("run"); $("#t-go").textContent = "Start rest"; }
+function startTimer() {
+  stopTimer(); left = secs; $("#t-clock").textContent = fmt(left); $("#t-panel").classList.add("run"); $("#t-go").textContent = "Stop";
+  iv = setInterval(() => { left--; $("#t-clock").textContent = fmt(Math.max(0, left)); if (left <= 0) { stopTimer(); $("#t-clock").textContent = "Go!"; if (navigator.vibrate) navigator.vibrate([200, 100, 200]); } }, 1000);
+}
+$("#t-go").onclick = () => iv ? stopTimer() : startTimer();
+function startTimerIfOpen() { if (!$("#t-panel").hidden && !iv) startTimer(); }
+
+// ---------- Animations ----------
+let rafOn = false;
+const SPEED = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0.5 : 1;
+function animLoop() {
+  if (rafOn) return; rafOn = true;
+  const t0 = performance.now();
+  const step = now => {
+    const open = $$(".anim:not([hidden])");
+    if (!open.length) { rafOn = false; return; }
+    open.forEach(box => { const A = LFL_ANIM.A[box.dataset.for]; if (A) box.querySelector("svg").innerHTML = LFL_ANIM.draw(A, (now - t0) * SPEED); });
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+// ---------- Start ----------
+function boot() {
+  if (!S.profile) { $("#quiz").hidden = false; $("#app").hidden = true; quizState(); return; }
+  $("#quiz").hidden = true; $("#app").hidden = false;
+  $("#lede").textContent = "Two or three short sessions a week. Each one: a 5-minute warm-up, five strength exercises and 3 minutes of balance.";
+  $("#wk-num").textContent = S.week; renderProfile(); renderToday(); renderPlan(); renderProgress();
+}
+boot();
+
+// ---------- Email card (optional; asked once the plan is built) ----------
+(function () {
+  const box = $("#mailcard"), st = localStorage.getItem("lfl-mail");
+  if (!st) box.hidden = false;
+  $("#mc-no").onclick = () => { localStorage.setItem("lfl-mail", "later"); box.hidden = true; };
+  $("#mc-go").onclick = () => {
+    const email = $("#mc-email").value.trim(), ok = $("#mc-ok").checked;
+    const at = email.indexOf("@"), dot = email.lastIndexOf(".");
+    const valid = at > 0 && dot > at + 1 && dot < email.length - 2 && email.indexOf(" ") < 0;
+    $("#mc-err").style.display = valid && ok ? "none" : "block";
+    if (!valid || !ok) return;
+    /* preview: nothing is sent. Live: the same Google Form post as the front page. */
+    localStorage.setItem("lfl-mail", "sent");
+    box.innerHTML = "<h2>Done.</h2><p style='margin:0'>The link is on its way to your inbox.</p>";
+  };
+})();
+
+// Analytics only if the visitor already said yes on the home page.
+if (localStorage.getItem("lfl-consent") === "yes") {
+  window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+  gtag("js", new Date()); gtag("config", "G-KK5MW29TMK", { anonymize_ip: true });
+  const s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=G-KK5MW29TMK"; document.head.appendChild(s);
+}
+</script>
+</body>
+</html>

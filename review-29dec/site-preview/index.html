@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lift For Later · A free 12-week strength plan for women 35+</title>
+<meta name="description" content="A free 12-week strength plan for women over 35: set to your level, at home or in the gym, two or three short sessions a week. Built on the WHO guidelines.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="A free 12-week strength plan for women 35+">
+<meta property="og:description" content="Two short strength sessions a week, at home. Built on the WHO guidelines, explained without the hype.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{
+  --page:#E3E9E7; --bg:#F6F8F7; --card:#FFFFFF; --ink:#22302F; --muted:#56635F; --line:rgba(34,48,47,.12);
+  --primary:#2F5862; --primary-dark:#24474F; --soft:#D3E5E1; --sand:#E5C99C; --onp:#F6F8F7; --onpm:#CFE0E2;
+  --font:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 17px/1.6 var(--font)}
+a{color:inherit}
+.shell{max-width:1180px;margin:0 auto;padding:20px}
+.panel{background:var(--bg);border-radius:28px;padding:0 56px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:30px 0}
+.wordmark{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none}
+nav a{font-size:15px;font-weight:500;text-decoration:none;margin-left:26px}
+nav a:hover{color:var(--primary)}
+.hero{display:grid;grid-template-columns:1fr 380px;gap:72px;align-items:center;padding:40px 0 96px}
+.eyebrow{font-size:15px;font-weight:600;color:var(--primary);margin:0 0 18px}
+h1{font-weight:700;font-size:clamp(38px,5vw,56px);line-height:1.08;letter-spacing:-.02em;margin:0 0 22px}
+h1 span{color:var(--primary)}
+.lede{font-size:19px;color:var(--muted);max-width:28em;margin:0 0 32px}
+form{max-width:470px}
+label{display:block;font-size:14px;font-weight:600;margin:0 0 8px}
+.row{display:flex;gap:10px}
+input[type=text],input[type=email]{width:100%;font:inherit;font-size:16px;height:52px;padding:0 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);margin:0 0 14px}
+.row input{margin:0}
+input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(47,88,98,.16)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted);margin:14px 0 0;font-weight:400}
+.consent input{margin-top:3px;width:18px;height:18px;accent-color:var(--primary);flex:none}
+button{flex:none;height:52px;font:600 16px/1 var(--font);color:var(--onp);background:var(--primary);border:0;border-radius:14px;padding:0 24px;cursor:pointer}
+button:hover{background:var(--primary-dark)}
+button:disabled{opacity:.6;cursor:default}
+.fine{font-size:13px;color:var(--muted);margin:12px 0 0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.error{color:#9A3B2E;font-size:14px;margin:8px 0 0;display:none}
+.done{max-width:470px;background:var(--card);border-radius:22px;padding:28px}
+.done h2{font-size:24px;font-weight:700;margin:0 0 8px}
+.done p{margin:0;color:var(--muted)}
+.done .dl{display:inline-block;text-decoration:none;font:600 16px/1 var(--font);color:var(--onp);background:var(--primary);border-radius:14px;padding:18px 24px;margin:20px 0 0}
+.arch{position:relative;width:380px;height:560px}
+.arch .outline{position:absolute;right:-18px;top:-18px;width:100%;height:100%;border:1.5px solid var(--primary);opacity:.35;border-radius:190px 190px 24px 24px}
+.arch .img{position:absolute;inset:0;border-radius:190px 190px 24px 24px;overflow:hidden;background:var(--soft)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block}
+.chip{position:absolute;left:18px;bottom:18px;background:var(--card);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:600}
+section{padding:88px 0;border-top:1px solid var(--line)}
+h3{font-weight:700;font-size:32px;line-height:1.15;letter-spacing:-.01em;margin:0 0 40px}
+.inside{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0;padding:0;list-style:none}
+.inside li{background:var(--card);border-radius:22px;padding:30px 28px}
+.inside .n{display:flex;align-items:center;justify-content:center;width:40px;height:48px;border-radius:20px 20px 8px 8px;background:var(--soft);color:var(--primary);font-weight:700;margin:0 0 20px}
+.inside strong{display:block;font-weight:700;font-size:18px;margin:0 0 8px}
+.inside p{margin:0;color:var(--muted);font-size:16px}
+.why{background:var(--primary);color:var(--onp);border-radius:28px;padding:56px;margin:0 0 88px}
+.why .k{font-size:15px;font-weight:600;color:var(--sand);margin:0 0 20px}
+.why p.q{font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.3;margin:0;max-width:24em}
+.why .rule{width:48px;height:3px;border-radius:2px;background:var(--sand);margin:28px 0 14px}
+.why cite{font-style:normal;font-size:14px;color:var(--onpm)}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+.about h3{margin:0}
+.about p{margin:0 0 14px;color:var(--muted)}
+.about .links a{margin-right:20px;font-weight:600;color:var(--primary);text-decoration:none}
+footer{padding:32px 0 48px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+footer p{margin:0 0 8px;max-width:46em}
+@media (max-width:900px){
+  .shell{padding:10px}
+  .panel{padding:0 22px;border-radius:22px}
+  nav{display:none}
+  .hero{grid-template-columns:1fr;gap:40px;padding:12px 0 64px}
+  .arch{width:min(320px,82vw);height:min(470px,120vw);margin:0 auto}
+  .arch .outline{right:-12px;top:-12px}
+  .row{flex-direction:column}
+  button{width:100%}
+  .inside{grid-template-columns:1fr;gap:14px}
+  .why{padding:36px 26px;margin-bottom:56px}
+  .about{grid-template-columns:1fr;gap:16px}
+  section{padding:56px 0}
+  h3{margin-bottom:28px}
+}
+.cookie{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;background:var(--card);color:var(--ink);border-radius:18px;box-shadow:0 8px 30px rgba(34,48,47,.18);padding:18px 20px;display:flex;gap:16px;align-items:center;font-size:14px;line-height:1.45;z-index:50}
+.cookie[hidden]{display:none}
+.cookie p{margin:0;color:var(--muted)}
+.cookie .b{display:flex;gap:8px;flex:none}
+.cookie button{height:40px;padding:0 16px;font-size:14px;border-radius:12px}
+.cookie button.no{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.linkish{background:none;border:0;padding:0;height:auto;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;width:auto}
+.linkish:hover{background:none}
+@media (max-width:600px){.cookie{flex-direction:column;align-items:stretch}.cookie .b button{flex:1}}
+
+.cta{display:inline-flex;align-items:center;justify-content:center;height:58px;padding:0 30px;border-radius:16px;background:var(--primary);color:var(--onp);font:700 17px/1 var(--font);text-decoration:none}
+.cta:hover{background:var(--primary-dark)}
+.under{font-size:14px;color:var(--muted);margin:14px 0 0}
+.under a{color:var(--primary);font-weight:600}
+.arch img{object-position:50% 12%}
+.show{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.show h3{margin:0 0 18px}
+.show p{color:var(--muted);margin:0 0 14px;max-width:30em}
+.show ul{margin:18px 0 0;padding:0;list-style:none}
+.show li{padding:12px 0;border-top:1px solid var(--line);font-weight:600}
+.show li span{display:block;font-weight:400;color:var(--muted);font-size:15px}
+.glass{background:var(--primary);border-radius:24px;overflow:hidden}
+.glass video{display:block;width:100%;height:auto}
+.glass p{margin:0;padding:12px 18px 14px;font-size:13px;color:var(--onpm);max-width:none}
+.moves{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:900px}
+.move{background:var(--card);border-radius:22px;overflow:hidden}
+.move .clip{aspect-ratio:4/7;overflow:hidden;background:var(--soft)}
+.move video{width:100%;height:100%;object-fit:cover;display:block}
+.move div.t{padding:18px 20px 22px}
+.move strong{display:block;font-size:18px;margin:0 0 4px}
+.move p{margin:0;color:var(--muted);font-size:15px}
+.sub{color:var(--muted);margin:-26px 0 32px;max-width:36em}
+.mail{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+.mail h3{margin:0 0 12px}
+.mail .lead{color:var(--muted);margin:0}
+.pv{position:sticky;top:0;z-index:60;background:var(--sand);color:var(--ink);font-size:13px;font-weight:600;text-align:center;padding:8px 12px}
+@media (max-width:900px){
+  .cta{width:100%}
+  .show{grid-template-columns:1fr;gap:28px}
+  .moves{grid-template-columns:1fr;gap:14px}
+  .move{display:grid;grid-template-columns:40% 1fr;align-items:center}
+  .sub{margin:-14px 0 24px}
+  .mail{grid-template-columns:1fr;gap:20px}
+}
+</style>
+</head>
+<body>
+<div class="pv">Preview. Not live. The email form here sends nothing.</div>
+<div class="shell">
+<div class="panel">
+  <header class="top">
+    <a class="wordmark" href="/"><svg width="26" height="23" viewBox="12 18 76 66" fill="none" aria-hidden="true"><path d="M28 76V44a22 22 0 0 1 44 0v32" stroke="#2F5862" stroke-width="7" stroke-linecap="round"/><circle cx="50" cy="47" r="8" fill="#D9B57A"/><path d="M16 80h68" stroke="#D9B57A" stroke-width="6" stroke-linecap="round"/></svg>Lift For Later</a>
+    <nav><a href="#show">What we do</a><a href="#moves">The moves</a><a href="#inside">The plan</a><a href="#mail">By email</a></nav>
+  </header>
+
+  <main>
+    <div class="hero" id="start">
+      <div>
+        <p class="eyebrow">A free 12-week plan for women 35+</p>
+        <h1>Stronger after 35, in <span>two short sessions</span> a week.</h1>
+        <p class="lede">At home or in the gym, set to your level in five quick questions. Every move is shown, and every claim comes with its study.</p>
+        <a class="cta" href="plan.html">Start my free plan</a>
+        <p class="under">Free. No account, no app. <a href="#mail">Or get the link by email</a></p>
+      </div>
+
+      <div class="arch" aria-hidden="true">
+        <div class="outline"></div>
+        <div class="img"><img src="nora.jpg" alt="" width="760" height="1120"></div>
+        <div class="chip">12 weeks · your level</div>
+      </div>
+    </div>
+
+    <section id="show">
+      <div class="show">
+        <div class="glass">
+          <video src="inside.mp4" poster="inside.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A woman squats, then becomes a glass figure whose thigh and glute muscles light up"></video>
+          <p>Illustration. The glow is our drawing, not a measurement.</p>
+        </div>
+        <div>
+          <h3>We show you the inside.</h3>
+          <p>Most strength advice was tested on men. We start from studies in women where they exist, and we say so when one was done in men.</p>
+          <p>Then we show what a lift does inside the body: which muscles work, and what the study measured.</p>
+          <ul>
+            <li>Studies in women first<span>Who was studied is on screen in every video.</span></li>
+            <li>The paper, not a summary of it<span>Every post links to its source.</span></li>
+            <li>No hype<span>Education, not medical advice.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="moves">
+      <h3>The moves, shown.</h3>
+      <p class="sub">The plan is built on a handful of lifts. Here are three of them.</p>
+      <div class="moves">
+        <div class="move"><div class="clip"><video src="squat.mp4" poster="squat.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Squat, seen from the side"></video></div><div class="t"><strong>Squat</strong><p>Hips back and down, heels on the floor, chest up.</p></div></div>
+        <div class="move"><div class="clip"><video src="hinge.mp4" poster="hinge.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Hip hinge with a kettlebell, seen from the side"></video></div><div class="t"><strong>Hip hinge</strong><p>Hips back, back long, the weight close to your legs.</p></div></div>
+        <div class="move"><div class="clip"><video src="pushup.mp4" poster="pushup.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Push-up with the hands on a counter, seen from the side"></video></div><div class="t"><strong>Counter push-up</strong><p>One straight line from head to heels.</p></div></div>
+      </div>
+    </section>
+
+    <section id="inside">
+      <h3>What's inside</h3>
+      <ul class="inside">
+        <li><span class="n">1</span><strong>Set to your level</strong><p>Five quick questions, then one of three levels. Home with dumbbells, a band, or the gym, two or three sessions a week of 20 or 30 minutes.</p></li>
+        <li><span class="n">2</span><strong>12 weeks in three phases</strong><p>Learn the moves, build, get stronger. Warm-up, five exercises and balance every session, with a simple rule for when to go heavier.</p></li>
+        <li><span class="n">3</span><strong>Progress you can see</strong><p>Log sets and weights, a chair test at weeks 1, 4, 8 and 12, weekly check-ins, and short notes on protein, sleep and training on bad days.</p></li>
+      </ul>
+    </section>
+
+    <div class="why" id="why">
+      <p class="k">Why twice a week</p>
+      <p class="q">“Adults should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week, as these provide additional health benefits.”</p>
+      <div class="rule"></div>
+      <cite>WHO 2020 guidelines on physical activity. Bull et al., Br J Sports Med 2020, doi:10.1136/bjsports-2020-102955</cite>
+    </div>
+
+    <section id="mail">
+      <div class="mail" id="signup">
+        <div>
+          <h3>Prefer it in your inbox?</h3>
+          <p class="lead">We send the link to your plan, then a short note now and then when a new study is worth your time.</p>
+        </div>
+        <div>
+        <form id="form" novalidate>
+          <label for="name">First name <span style="color:var(--muted);font-weight:400">(optional)</span></label>
+          <input id="name" name="name" type="text" autocomplete="given-name">
+          <label for="email">Where should we send it?</label>
+          <div class="row">
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="Your email" required>
+            <button type="submit" id="submit">Send me the plan</button>
+          </div>
+          <p class="error" id="err-email">Please enter a valid email address.</p>
+          <label class="consent"><input id="consent" type="checkbox" required> <span>Yes, send me the plan and occasional Lift For Later emails. I can unsubscribe any time.</span></label>
+          <p class="error" id="err-consent">Please tick the box so we can send you the plan.</p>
+          <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <p class="fine">Free. No app, no spam. <a href="#privacy">Privacy</a></p>
+        </form>
+        <div class="done" id="done" hidden>
+          <h2 id="thanks">Thank you.</h2>
+          <p>Your plan is ready. Open it, answer five quick questions, and start this week. Save the page to your phone's home screen.</p>
+          <a class="dl" href="plan.html">Open my 12-week plan</a>
+          <p class="fine">Education, not medical advice.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about">
+        <h3>About Lift For Later</h3>
+        <div>
+          <p>Lift For Later explains strength-training research for women over 35, one study at a time. Every post links to its source.</p>
+          <p>Every post is checked against the original studies. It's education, not medical advice: talk to your doctor before you start a new exercise programme.</p>
+          <p class="links"><a href="https://www.instagram.com/liftforlater/">Instagram</a><a href="https://www.threads.com/@liftforlater">Threads</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="privacy">
+    <p><strong style="color:var(--ink);font-weight:600">Privacy.</strong> We use your email only to send you the plan and the Lift For Later newsletter. We never sell or share it. To be removed, email <a href="mailto:liftforlater@gmail.com">liftforlater@gmail.com</a>.</p>
+    <p>Cookies: only if you accept, we use Google Analytics to count visits and see which posts bring people here. <button type="button" class="linkish" id="cookie-settings">Cookie settings</button></p>
+    <p>The photos and the presenter on this site are AI-generated. © 2026 Lift For Later · <a href="/privacy">Privacy Policy</a></p>
+  </footer>
+</div>
+</div>
+
+<div class="cookie" id="cookie" hidden role="dialog" aria-label="Cookies">
+  <p>May we use Google Analytics cookies to count visits? It helps us see which posts are useful. Nothing else.</p>
+  <div class="b"><button type="button" class="no" id="cookie-no">No thanks</button><button type="button" id="cookie-yes">OK</button></div>
+</div>
+
+<script>
+// Google Analytics loads only after the visitor says OK (GDPR / LEK 9:28). Choice kept in localStorage.
+const GA_ID = "G-KK5MW29TMK";
+function loadGA() {
+  if (window.gtag) return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", GA_ID, { anonymize_ip: true });
+  const s = document.createElement("script");
+  s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+  document.head.appendChild(s);
+}
+const banner = document.getElementById("cookie");
+const choice = localStorage.getItem("lfl-consent");
+/* preview: no analytics, no banner */
+document.getElementById("cookie-yes").onclick = () => { localStorage.setItem("lfl-consent", "yes"); banner.hidden = true; loadGA(); };
+document.getElementById("cookie-no").onclick = () => { localStorage.setItem("lfl-consent", "no"); banner.hidden = true; };
+document.getElementById("cookie-settings").onclick = () => {
+  if (localStorage.getItem("lfl-consent") === "yes") {
+    // Withdraw: forget the choice, delete the GA cookies, reload without GA.
+    localStorage.removeItem("lfl-consent");
+    document.cookie.split(";").map(c => c.split("=")[0].trim()).filter(n => n === "_ga" || n.startsWith("_ga_"))
+      .forEach(n => { document.cookie = n + "=; Max-Age=0; path=/; domain=." + location.hostname.replace(/^www\./, ""); document.cookie = n + "=; Max-Age=0; path=/"; });
+    location.reload();
+  } else { banner.hidden = false; }
+};
+</script>
+
+<script>
+const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdicK5xBkjHJpdW_KBRBQsFPC19dTTbLi9Vp4oVJm7tmqI16Q/formResponse";
+const CONSENT = "Yes, send me the plan and occasional Lift For Later emails. I can unsubscribe any time.";
+const f = document.getElementById("form");
+f.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const email = f.email.value.trim(), name = f.name.value.trim(), ok = f.consent.checked;
+  const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+  document.getElementById("err-email").style.display = validEmail ? "none" : "block";
+  document.getElementById("err-consent").style.display = ok ? "none" : "block";
+  if (!validEmail || !ok) return;
+  const btn = document.getElementById("submit");
+  btn.disabled = true; btn.textContent = "Sending…";
+  if (!f.website.value) {   // bots fill the hidden field; they get the thank-you without a row in the sheet
+    const body = new URLSearchParams({ emailAddress: email, "entry.195072094": name, "entry.1664592190": CONSENT });
+    /* preview: nothing is sent */
+  }
+  if (name) document.getElementById("thanks").textContent = "Thank you, " + name + ".";
+  if (window.gtag) gtag("event", "generate_lead", { form: "free_plan" });
+  f.hidden = true; document.getElementById("done").hidden = false;
+  document.getElementById("done").scrollIntoView({ behavior: "smooth", block: "start" });
+});
+</script>
+</body>
+</html>
