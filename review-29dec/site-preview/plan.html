@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta name="robots" content="noindex,nofollow">
+<script>window.LFL_PREVIEW = true;</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
@@ -132,10 +133,11 @@ details.block[open] summary::after{content:"–"}
 .mailcard{background:var(--card);border-radius:22px;padding:18px 20px;margin:0 0 16px;box-shadow:0 1px 0 var(--line)}
 .mailcard h2{font-size:19px;margin:0 0 4px}.mailcard p{margin:0 0 12px;color:var(--muted);font-size:15px}
 .mailcard .r{display:flex;gap:8px}.mailcard input[type=email]{flex:1;min-width:0;height:48px;border:1px solid var(--line);border-radius:14px;padding:0 14px;font:16px inherit;background:var(--bg);color:var(--ink)}
-.mailcard .btn{padding:0 20px;height:48px;font-size:16px}
+.mailcard .btn{padding:0 20px;height:48px;font-size:16px;white-space:nowrap}
 .mailcard label{display:flex;gap:8px;align-items:flex-start;font-size:13px;color:var(--muted);margin:10px 0 0}
 .mailcard label input{margin-top:2px;width:17px;height:17px;accent-color:var(--primary);flex:none}
-.mailcard .linkish{margin:10px 0 0}.mailcard .err{color:#9A3B2E;font-size:13px;margin:8px 0 0;display:none}
+.mailcard .linkish{margin:10px 0 0}.mailcard .err{color:#9A3B2E;font-size:13px;margin:8px 0 0}
+.acct{font-size:14px;color:var(--muted);margin:0 0 14px}.acct .linkish{margin:0 0 0 8px}
 .pv{position:sticky;top:0;z-index:60;background:var(--sand);color:var(--ink);font-size:13px;font-weight:600;text-align:center;padding:8px 12px}
 </style>
 </head>
@@ -144,16 +146,27 @@ details.block[open] summary::after{content:"–"}
 <div class="shell">
 <header class="top">
   <a class="wordmark" href="index.html"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 58V30a18 18 0 0 1 36 0v28" fill="none" stroke="#2F5862" stroke-width="7" stroke-linecap="round"/><circle cx="32" cy="31" r="7" fill="#E5C99C"/></svg>Lift For Later</a>
-  
 </header>
 
 <p class="eyebrow">Your free 12-week plan</p>
 <h1>Get stronger in <span>12 weeks</span>.</h1>
 <p class="lede" id="lede">Two to four short sessions a week, at home or in the gym. Answer five quick questions and the plan sets itself to your level.</p>
 
+<div class="mailcard" id="mailcard" hidden>
+  <h2 id="mc-title">Save your plan</h2>
+  <p id="mc-text">Create your free account: type your email and we send you a sign-in link. No password. Your plan and your log then follow you to any phone or computer.</p>
+  <div class="r"><input type="email" id="mc-email" placeholder="Your email" autocomplete="email"><button class="btn" id="mc-go">Send my link</button></div>
+  <label><input type="checkbox" id="mc-news"> <span>Also send me the short weekly Lift For Later email. I can unsubscribe any time.</span></label>
+  <p class="err" id="mc-err" hidden></p>
+  <p class="small" style="margin:10px 0 0">We save your level, your sessions and your weights. Your health answers and check-ins stay on this device. <a href="privacy.html">Privacy</a></p>
+  <button class="linkish" id="mc-no">Not now</button>
+</div>
+<p class="acct" id="acct" hidden></p>
+<p class="acct" id="signin-hint" hidden><button class="linkish" id="si-open" style="margin:0">Already saved a plan? Sign in</button></p>
+
 <section id="quiz" class="quiz" hidden>
   <h2>Set up your plan</h2>
-  <p class="small">Takes a minute. Your answers stay on this device.</p>
+  <p class="small">Takes a minute. These answers stay on this device.</p>
   <div class="q" data-q="safety"><p>First, does any of this apply to you? Tick all that do.</p>
     <div class="opts multi">
       <button data-v="heart">Chest pain, a heart condition, or high blood pressure that isn't controlled</button>
@@ -198,14 +211,6 @@ details.block[open] summary::after{content:"–"}
 </section>
 
 <div id="app" hidden>
-  <div class="mailcard" id="mailcard" hidden>
-    <h2>Save your plan</h2>
-    <p>Create your free account: type your email and we send you a sign-in link. No password. Your plan and your log then follow you to any phone or computer.</p>
-    <div class="r"><input type="email" id="mc-email" placeholder="Your email" autocomplete="email"><button class="btn" id="mc-go">Send my link</button></div>
-    <label><input type="checkbox" id="mc-ok"> <span>Also send me the short weekly Lift For Later email. I can unsubscribe any time.</span></label>
-    <p class="err" id="mc-err">Please enter a valid email address.</p>
-    <button class="linkish" id="mc-no">Not now</button>
-  </div>
   <div class="profile"><span id="prof"></span><button class="linkish" id="redo">Change answers</button></div>
   <div class="weekbar">
     <button id="wk-prev" aria-label="Previous week">‹</button>
@@ -369,7 +374,7 @@ details.block[open] summary::after{content:"–"}
 
 <footer>
   <p>Sources: Bull et al., Br J Sports Med 2020 (WHO guidelines) · Momma et al., Br J Sports Med 2022 · American College of Sports Medicine, Med Sci Sports Exerc 2009 · Fragala et al., J Strength Cond Res 2019 · Peterson et al., Ageing Res Rev 2010 · Peterson et al., Med Sci Sports Exerc 2011 · Watson et al., J Bone Miner Res 2018 · Sherrington et al., Cochrane Database Syst Rev 2019 · Jones et al., Res Q Exerc Sport 1999 · Bauer et al., J Am Med Dir Assoc 2013 · Kovacevic et al., Sleep Med Rev 2018.</p>
-  <p>Education, not medical advice. © 2026 Lift For Later · <a href="https://liftforlater.com/privacy">Privacy Policy</a></p>
+  <p>Education, not medical advice. © 2026 Lift For Later · <a href="privacy.html">Privacy Policy</a></p>
 </footer>
 </div>
 
@@ -568,7 +573,7 @@ window.LFL_ANIM = {A, draw, FLOOR, pick};
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const KEY = "lfl-plan-v2";
 const S = Object.assign({profile: null, week: 1, slot: 0, sets: {}, w: {}, done: {}, adj: {}, ci: {}, chair: {}, cal: [1, 4]}, JSON.parse(localStorage.getItem(KEY) || "{}"));
-const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+const save = () => { S.updated = Date.now(); localStorage.setItem(KEY, JSON.stringify(S)); if (window.lflPush) lflPush(); };
 function track(name, params) { if (window.gtag) gtag("event", name, params || {}); }
 const esc = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 
@@ -903,24 +908,83 @@ function boot() {
   $("#quiz").hidden = true; $("#app").hidden = false;
   $("#lede").textContent = "Two to four short sessions a week. Each one: a 5-minute warm-up, five strength exercises and 3 minutes of balance.";
   $("#wk-num").textContent = S.week; renderProfile(); renderToday(); renderPlan(); renderProgress();
+  if (window.lflAccountReady) accountView();
 }
 boot();
 
-// ---------- Email card (optional; asked once the plan is built) ----------
-(function () {
-  const box = $("#mailcard"), st = localStorage.getItem("lfl-mail");
-  if (!st) box.hidden = false;
-  $("#mc-no").onclick = () => { localStorage.setItem("lfl-mail", "later"); box.hidden = true; };
-  $("#mc-go").onclick = () => {
-    const email = $("#mc-email").value.trim(), ok = $("#mc-ok").checked;
-    const at = email.indexOf("@"), dot = email.lastIndexOf(".");
-    const valid = at > 0 && dot > at + 1 && dot < email.length - 2 && email.indexOf(" ") < 0;
-    $("#mc-err").style.display = valid ? "none" : "block";
-    if (!valid) return;
-    /* preview: nothing is sent. Live: the same Google Form post as the front page. */
-    localStorage.setItem("lfl-mail", "sent");
-    box.innerHTML = "<h2>Check your inbox.</h2><p style='margin:0'>We sent a sign-in link to " + email.replace(/</g, '&lt;') + ". Open it on any device and your plan is there. (Preview: no email is sent.)</p>";
-  };
+// ---------- Account: a free account by email sign-in link (functions/api). Without it everything still works on this device. ----------
+const ACC = {email: null, timer: 0};
+window.lflAccountReady = true;
+// What the account stores. The health-screen answers, the joint answer and the weekly check-ins stay on this device.
+function cloudState() {
+  const c = JSON.parse(JSON.stringify(S)); delete c.ci;
+  if (c.profile) { delete c.profile.flags; delete c.profile.joints; delete c.profile.ans; }
+  return c;
+}
+async function api(method, path, body) {
+  if (window.LFL_PREVIEW) return path === "/api/plan" && method === "GET" ? {status: 200, signed_in: false} : {status: 200, ok: true, preview: true};
+  try {
+    const r = await fetch(path, {method, credentials: "same-origin", headers: body ? {"content-type": "application/json"} : {}, body: body ? JSON.stringify(body) : undefined});
+    let j = {}; try { j = await r.json(); } catch (_) {}
+    return Object.assign({status: r.status}, j);
+  } catch (_) { return {status: 0}; }
+}
+window.lflPush = () => { if (!ACC.email || !S.profile) return; clearTimeout(ACC.timer); ACC.timer = setTimeout(() => api("PUT", "/api/plan", {state: cloudState()}), 1500); };
+function accountView(mode) {
+  const card = $("#mailcard"), acct = $("#acct"), hint = $("#signin-hint"), later = localStorage.getItem("lfl-mail") === "later";
+  if (ACC.email) {
+    card.hidden = true; hint.hidden = true; acct.hidden = false;
+    acct.innerHTML = "Signed in as <b></b>. Your plan is saved.<button class='linkish' id='ac-out'>Sign out</button><button class='linkish' id='ac-del'>Delete my account</button>";
+    acct.querySelector("b").textContent = ACC.email;
+    $("#ac-out").onclick = async () => { await api("POST", "/api/account", {action: "sign_out"}); ACC.email = null; accountView(); };
+    $("#ac-del").onclick = async () => { if (!confirm("Delete your account and the plan saved in it? What is on this device stays.")) return; await api("DELETE", "/api/account"); ACC.email = null; accountView(); };
+    return;
+  }
+  acct.hidden = true;
+  const signin = mode === "signin";
+  card.hidden = !(signin || (S.profile && !later));
+  hint.hidden = !card.hidden;
+  $("#mc-title").textContent = S.profile ? "Save your plan" : "Sign in";
+  $("#mc-text").textContent = S.profile ? "Create your free account: type your email and we send you a sign-in link. No password. Your plan and your log then follow you to any phone or computer."
+    : "Type the email you saved your plan with, and we send you a sign-in link. No password.";
+}
+$("#si-open").onclick = () => { localStorage.removeItem("lfl-mail"); accountView("signin"); $("#mc-email").focus(); };
+$("#mc-no").onclick = () => { localStorage.setItem("lfl-mail", "later"); accountView(); };
+$("#mc-go").onclick = async () => {
+  const email = $("#mc-email").value.trim(), err = $("#mc-err"), at = email.indexOf("@"), dot = email.lastIndexOf(".");
+  const valid = at > 0 && dot > at + 1 && dot < email.length - 2 && email.indexOf(" ") < 0;
+  err.hidden = valid; err.textContent = "Please enter a valid email address."; if (!valid) return;
+  $("#mc-go").disabled = true;
+  const r = await api("POST", "/api/login", {email, newsletter: $("#mc-news").checked});
+  $("#mc-go").disabled = false;
+  if (r.status !== 200) { err.hidden = false; err.textContent = r.status === 429 ? "That was a few tries in a row. Please wait a little and try again." : "We could not send the link just now. Please try again in a minute."; return; }
+  track("sign_up_link", {});
+  const box = $("#mailcard"); box.innerHTML = "<h2>Check your inbox.</h2><p style='margin:0'>We sent a sign-in link to <b></b>. It works once, for 30 minutes. Open it on the device where you want your plan.</p>";
+  box.querySelector("b").textContent = email;
+  if (r.preview) box.insertAdjacentHTML("beforeend", "<p class='small' style='margin:8px 0 0'>Preview: no email is sent.</p>");
+  if (r.dev_link) box.insertAdjacentHTML("beforeend", "<p class='small' style='margin:8px 0 0'><a id='dev-link'>Local test link</a></p>"), $("#dev-link").href = r.dev_link;
+};
+(async function account() {
+  const t = new URLSearchParams(location.search).get("t");
+  if (t) {
+    const v = await api("POST", "/api/verify", {t});
+    history.replaceState(null, "", location.pathname);
+    if (v.status !== 200) { accountView("signin"); const e = $("#mc-err"); e.hidden = false; e.textContent = "That sign-in link has expired or was already used. Ask for a new one here."; return; }
+    track("sign_in", {});
+  }
+  const r = await api("GET", "/api/plan");
+  if (r.signed_in) {
+    ACC.email = r.email;
+    const sv = r.state;
+    if (sv && sv.profile && (!S.profile || (sv.updated || 0) > (S.updated || 0))) {
+      // the saved plan is newer (or this device has none): take it, and keep what only lives here (health answers, check-ins)
+      const keep = {ci: S.ci, flags: S.profile && S.profile.flags, joints: S.profile && S.profile.joints, ans: S.profile && S.profile.ans};
+      Object.assign(S, sv); S.ci = keep.ci || {};
+      S.profile.flags = keep.flags || []; if (keep.joints != null) S.profile.joints = keep.joints; if (keep.ans) S.profile.ans = keep.ans;
+      localStorage.setItem(KEY, JSON.stringify(S)); boot();
+    } else if (S.profile) api("PUT", "/api/plan", {state: cloudState()});
+  }
+  accountView();
 })();
 
 // Analytics only if the visitor already said yes on the home page.
