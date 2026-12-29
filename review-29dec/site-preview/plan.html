@@ -140,16 +140,16 @@ details.block[open] summary::after{content:"–"}
 </style>
 </head>
 <body>
-<div class="pv">Preview. Not live. The email card here sends nothing.</div>
+<div class="pv">Preview. Not live. The sign-up here sends nothing.</div>
 <div class="shell">
 <header class="top">
   <a class="wordmark" href="index.html"><svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 58V30a18 18 0 0 1 36 0v28" fill="none" stroke="#2F5862" stroke-width="7" stroke-linecap="round"/><circle cx="32" cy="31" r="7" fill="#E5C99C"/></svg>Lift For Later</a>
-  <a class="print" href="https://liftforlater.com/lift-for-later-2x20-strength-plan.pdf">Printable starter</a>
+  
 </header>
 
 <p class="eyebrow">Your free 12-week plan</p>
 <h1>Get stronger in <span>12 weeks</span>.</h1>
-<p class="lede" id="lede">Two or three short sessions a week, at home or in the gym. Answer five quick questions and the plan sets itself to your level.</p>
+<p class="lede" id="lede">Two to four short sessions a week, at home or in the gym. Answer five quick questions and the plan sets itself to your level.</p>
 
 <section id="quiz" class="quiz" hidden>
   <h2>Set up your plan</h2>
@@ -192,17 +192,18 @@ details.block[open] summary::after{content:"–"}
     <div class="opts">
       <button data-v="2">2 days<small>The minimum the WHO advises for strength</small></button>
       <button data-v="3">3 days</button>
+      <button data-v="4">4 days<small>If you already train: both sessions, twice each</small></button>
     </div></div>
   <button id="quiz-go" class="btn finish mt" disabled>Build my plan</button>
 </section>
 
 <div id="app" hidden>
   <div class="mailcard" id="mailcard" hidden>
-    <h2>Keep your plan</h2>
-    <p>Your plan lives on this device. Get the link by email so you can find it again, plus a short note when a new study is worth your time.</p>
-    <div class="r"><input type="email" id="mc-email" placeholder="Your email" autocomplete="email"><button class="btn" id="mc-go">Send</button></div>
-    <label><input type="checkbox" id="mc-ok"> <span>Yes, send me the link and occasional Lift For Later emails. I can unsubscribe any time.</span></label>
-    <p class="err" id="mc-err">Please enter a valid email and tick the box.</p>
+    <h2>Save your plan</h2>
+    <p>Create your free account: type your email and we send you a sign-in link. No password. Your plan and your log then follow you to any phone or computer.</p>
+    <div class="r"><input type="email" id="mc-email" placeholder="Your email" autocomplete="email"><button class="btn" id="mc-go">Send my link</button></div>
+    <label><input type="checkbox" id="mc-ok"> <span>Also send me the short weekly Lift For Later email. I can unsubscribe any time.</span></label>
+    <p class="err" id="mc-err">Please enter a valid email address.</p>
     <button class="linkish" id="mc-no">Not now</button>
   </div>
   <div class="profile"><span id="prof"></span><button class="linkish" id="redo">Change answers</button></div>
@@ -692,7 +693,7 @@ const TIPS = [
 ];
 
 const phaseOf = w => PHASES[w <= 4 ? 0 : w <= 8 ? 1 : 2];
-const slotsFor = w => S.profile.days === 3 ? (w % 2 ? ["A", "B", "A"] : ["B", "A", "B"]) : ["A", "B"];
+const slotsFor = w => S.profile.days === 4 ? ["A", "B", "A", "B"] : S.profile.days === 3 ? (w % 2 ? ["A", "B", "A"] : ["B", "A", "B"]) : ["A", "B"];
 function setsFor(w, i) {
   const p = phaseOf(w).n, long = S.profile.time === 30;
   if (p === 1) return 2;
@@ -732,7 +733,7 @@ $("#quiz-go").onclick = () => {
   let lvl = +Q.exp - (Q.joints === "0" ? 0 : 1);
   if (Q.safety.some(v => v !== "none")) lvl = Math.min(lvl, 1);
   S.profile = {lvl: Math.max(1, lvl), equip: Q.equip, time: +Q.time, days: +Q.days, flags: Q.safety.filter(v => v !== "none"), joints: +Q.joints, ans: Object.assign({}, Q, {safety: [...Q.safety]})};
-  S.adj = {}; S.cal = S.profile.days === 3 ? [1, 3, 5] : [1, 4];
+  S.adj = {}; S.cal = S.profile.days === 4 ? [1, 2, 4, 5] : S.profile.days === 3 ? [1, 3, 5] : [1, 4];
   save(); track("plan_setup", {level: S.profile.lvl, equip: S.profile.equip, days: S.profile.days});
   boot(); window.scrollTo(0, 0);
 };
@@ -900,7 +901,7 @@ function animLoop() {
 function boot() {
   if (!S.profile) { $("#quiz").hidden = false; $("#app").hidden = true; quizState(); return; }
   $("#quiz").hidden = true; $("#app").hidden = false;
-  $("#lede").textContent = "Two or three short sessions a week. Each one: a 5-minute warm-up, five strength exercises and 3 minutes of balance.";
+  $("#lede").textContent = "Two to four short sessions a week. Each one: a 5-minute warm-up, five strength exercises and 3 minutes of balance.";
   $("#wk-num").textContent = S.week; renderProfile(); renderToday(); renderPlan(); renderProgress();
 }
 boot();
@@ -914,11 +915,11 @@ boot();
     const email = $("#mc-email").value.trim(), ok = $("#mc-ok").checked;
     const at = email.indexOf("@"), dot = email.lastIndexOf(".");
     const valid = at > 0 && dot > at + 1 && dot < email.length - 2 && email.indexOf(" ") < 0;
-    $("#mc-err").style.display = valid && ok ? "none" : "block";
-    if (!valid || !ok) return;
+    $("#mc-err").style.display = valid ? "none" : "block";
+    if (!valid) return;
     /* preview: nothing is sent. Live: the same Google Form post as the front page. */
     localStorage.setItem("lfl-mail", "sent");
-    box.innerHTML = "<h2>Done.</h2><p style='margin:0'>The link is on its way to your inbox.</p>";
+    box.innerHTML = "<h2>Check your inbox.</h2><p style='margin:0'>We sent a sign-in link to " + email.replace(/</g, '&lt;') + ". Open it on any device and your plan is there. (Preview: no email is sent.)</p>";
   };
 })();
 
